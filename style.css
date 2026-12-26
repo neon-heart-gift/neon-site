@@ -1,0 +1,3378 @@
+/* =========================================================
+   neon heart site — style
+   ========================================================= */
+
+@font-face{
+  font-family:'Tajawal';
+  font-style:normal;
+  font-weight:400;
+  font-display:swap;
+  src:url(fonts/tajawal-arabic-400.woff2) format('woff2');
+  unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face{
+  font-family:'Tajawal';
+  font-style:normal;
+  font-weight:400;
+  font-display:swap;
+  src:url(fonts/tajawal-latin-400.woff2) format('woff2');
+  unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face{
+  font-family:'Tajawal';
+  font-style:normal;
+  font-weight:500;
+  font-display:swap;
+  src:url(fonts/tajawal-arabic-500.woff2) format('woff2');
+  unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face{
+  font-family:'Tajawal';
+  font-style:normal;
+  font-weight:500;
+  font-display:swap;
+  src:url(fonts/tajawal-latin-500.woff2) format('woff2');
+  unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face{
+  font-family:'Tajawal';
+  font-style:normal;
+  font-weight:700;
+  font-display:swap;
+  src:url(fonts/tajawal-arabic-700.woff2) format('woff2');
+  unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face{
+  font-family:'Tajawal';
+  font-style:normal;
+  font-weight:700;
+  font-display:swap;
+  src:url(fonts/tajawal-latin-700.woff2) format('woff2');
+  unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face{
+  font-family:'Tajawal';
+  font-style:normal;
+  font-weight:800;
+  font-display:swap;
+  src:url(fonts/tajawal-arabic-800.woff2) format('woff2');
+  unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face{
+  font-family:'Tajawal';
+  font-style:normal;
+  font-weight:800;
+  font-display:swap;
+  src:url(fonts/tajawal-latin-800.woff2) format('woff2');
+  unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root{
+  --ink:#02090f;
+  --ink2:#06171f;
+  --magenta:#e8c884;
+  --cyan:#31d6c2;
+  --violet:#d8b877;
+  --text:#f5efe0;
+  --muted:rgba(245,239,224,.58);
+  --edge:rgba(232,200,132,.26);
+  --font:'Tajawal',"Noto Sans Arabic",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+
+html,body{height:100%}
+body.is-locked{overflow:hidden}
+html{
+  background:var(--ink);
+  -webkit-text-size-adjust:100%;
+}
+body{
+  margin:0;
+  min-height:100svh;
+  font-family:var(--font);
+  color:var(--text);
+  background:var(--ink);
+  overflow-x:hidden;
+  overscroll-behavior-y:none;
+  touch-action:manipulation;
+  -webkit-tap-highlight-color:transparent;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+button{font-family:inherit}
+h1,p{margin:0}
+
+/* ================= الخلفية ================= */
+.bg{
+  position:fixed;
+  inset:0;
+  z-index:0;
+  overflow:hidden;
+  background:
+    radial-gradient(85% 55% at 12% 4%, rgba(232,200,132,.34) 0%, transparent 62%),
+    radial-gradient(70% 50% at 92% 12%, rgba(247,231,192,.34) 0%, transparent 60%),
+    radial-gradient(95% 60% at 78% 96%, rgba(49,214,194,.26) 0%, transparent 62%),
+    radial-gradient(120% 80% at 50% 40%, #130b42 0%, #06171f 46%, #03010b 100%);
+  pointer-events:none;
+}
+.bg__bloom{
+  position:absolute;
+  inset:-6%;
+  background-size:cover;
+  background-position:center;
+  opacity:.62;
+  mix-blend-mode:screen;
+  animation:bloomDrift 68s ease-in-out infinite alternate;
+  will-change:transform;
+}
+@keyframes bloomDrift{
+  0%{transform:scale(1.03) translate3d(0,0,0)}
+  100%{transform:scale(1.075) translate3d(-1%,.9%,0)}
+}
+
+.bg__aurora{
+  position:absolute;
+  inset:-30% -10%;
+  opacity:.5;
+  mix-blend-mode:screen;
+  /* من غير filter:blur — التدرّجات نفسها ناعمة، والفلتر كان بياكل الفريمات على الموبايل */
+  /* الشفق والميش في طبقة واحدة بدل طبقتين — طبقة كاملة أقل على الكومبوزيتور */
+  background:
+    radial-gradient(44% 36% at 22% 30%, rgba(232,200,132,.5) 0%, rgba(232,200,132,.22) 38%, transparent 74%),
+    radial-gradient(40% 32% at 82% 22%, rgba(49,214,194,.4) 0%, rgba(49,214,194,.16) 40%, transparent 76%),
+    radial-gradient(46% 36% at 60% 78%, rgba(247,231,192,.46) 0%, rgba(247,231,192,.2) 40%, transparent 74%),
+    radial-gradient(30% 26% at 24% 28%, rgba(232,200,132,.4), transparent 70%),
+    radial-gradient(26% 24% at 74% 34%, rgba(49,214,194,.3), transparent 72%),
+    radial-gradient(34% 28% at 56% 74%, rgba(247,231,192,.38), transparent 72%),
+    radial-gradient(22% 20% at 38% 58%, rgba(197,140,255,.24), transparent 74%);
+  animation:auroraFloat 54s ease-in-out infinite alternate;
+  will-change:transform,opacity;
+}
+@keyframes auroraFloat{
+  0%{transform:translate3d(0,0,0) scale(1);opacity:.44}
+  50%{transform:translate3d(1.1%,-1.1%,0) scale(1.035);opacity:.55}
+  100%{transform:translate3d(-1.1%,.8%,0) scale(1.015);opacity:.46}
+}
+
+.bg__floor{
+  position:absolute;
+  left:-40%;
+  right:-40%;
+  bottom:-8%;
+  height:80%;
+  transform:perspective(900px) rotateX(42deg);
+  transform-origin:50% 100%;
+  -webkit-mask-image:linear-gradient(to top, rgba(0,0,0,1) 0%, rgba(0,0,0,.85) 34%, rgba(0,0,0,.35) 66%, transparent 92%);
+  mask-image:linear-gradient(to top, rgba(0,0,0,1) 0%, rgba(0,0,0,.85) 34%, rgba(0,0,0,.35) 66%, transparent 92%);
+  opacity:.95;
+  overflow:hidden;
+}
+/* الشبكة جوه عنصر متحرك بـ transform بس — مفيش إعادة رسم كل فريم */
+.bg__floorGrid{
+  position:absolute;
+  left:0;
+  right:0;
+  top:-60px;
+  bottom:-60px;
+  background-image:
+    linear-gradient(rgba(175,158,255,.95) 0 1.3px, transparent 1.3px),
+    linear-gradient(90deg, rgba(175,158,255,.72) 0 1.3px, transparent 1.3px),
+    linear-gradient(rgba(108,90,255,.55) 0 1.3px, transparent 1.3px),
+    linear-gradient(90deg, rgba(108,90,255,.4) 0 1.3px, transparent 1.3px);
+  background-size:46px 46px, 46px 46px, 138px 138px, 138px 138px;
+  animation:floorRun 15s linear infinite;
+  will-change:transform;
+  backface-visibility:hidden;
+}
+@keyframes floorRun{
+  from{transform:translate3d(0,-46px,0)}
+  to{transform:translate3d(0,46px,0)}
+}
+
+.bg__horizon{
+  position:absolute;
+  left:-12%;
+  right:-12%;
+  top:68.4%;
+  height:2px;
+  background:linear-gradient(90deg, transparent 0%, rgba(49,214,194,.9) 16%, rgba(232,200,132,1) 50%, rgba(247,231,192,.9) 82%, transparent 100%);
+  opacity:.85;
+}
+.bg__horizon::after{
+  content:'';
+  position:absolute;
+  left:6%;
+  right:6%;
+  top:-26px;
+  height:54px;
+  background:radial-gradient(50% 50% at 50% 50%, rgba(232,200,132,.45), rgba(247,231,192,.18) 48%, transparent 76%);
+}
+
+.bg__grid{
+  display:none;
+  position:absolute;
+  left:-60%;
+  right:-60%;
+  bottom:-8%;
+  height:64%;
+  background-image:
+    linear-gradient(rgba(105,84,255,.34) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(105,84,255,.34) 1px, transparent 1px);
+  background-size:58px 58px;
+  transform:perspective(340px) rotateX(64deg);
+  transform-origin:bottom center;
+  -webkit-mask-image:linear-gradient(to top, #000000 0%, rgba(0,0,0,.65) 38%, transparent 82%);
+  mask-image:linear-gradient(to top, #000000 0%, rgba(0,0,0,.65) 38%, transparent 82%);
+  opacity:.5;
+  animation:gridRun 7s linear infinite;
+}
+@keyframes gridRun{
+  from{background-position:0 0, 0 0}
+  to{background-position:0 58px, 0 0}
+}
+
+.bg__canvas{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  display:none;      /* بيتفتح بس وقت تنفيس القلب، وبعدها بيقفل */
+  opacity:1;
+}
+
+.bg__noise{
+  position:absolute;
+  inset:0;
+  background-size:96px 96px;
+  opacity:.05;
+}
+
+.bg__vignette{
+  position:absolute;
+  inset:0;
+  background:
+    radial-gradient(86% 66% at 50% 44%, transparent 42%, rgba(2,9,15,.6) 100%),
+    linear-gradient(to bottom, rgba(2,9,15,.45), transparent 20%, transparent 78%, rgba(2,9,15,.66));
+}
+
+/* ---------- طبقات العمق: ميش، أقواس ضوء، حلقات، شعاع، بوكيه ---------- */
+
+@keyframes meshDrift{
+  0%{transform:translate3d(-1.2%,-.6%,0) scale(1.02) rotate(0deg)}
+  50%{transform:translate3d(1.2%,1.2%,0) scale(1.045) rotate(1.6deg)}
+  100%{transform:translate3d(-.6%,.6%,0) scale(1.02) rotate(-1deg)}
+}
+
+.bg__arcs{
+  position:absolute;
+  inset:-10% -14%;
+  opacity:.42;
+  -webkit-mask-image:radial-gradient(72% 62% at 50% 44%, #000000 0%, rgba(0,0,0,.72) 56%, transparent 88%);
+  mask-image:radial-gradient(72% 62% at 50% 44%, #000000 0%, rgba(0,0,0,.72) 56%, transparent 88%);
+}
+.bg__arcs svg{display:block;width:100%;height:100%}
+.bg__arcsSpin{
+  transform-box:fill-box;
+  transform-origin:50% 50%;
+  animation:arcSpin 260s linear infinite;
+  will-change:transform;
+}
+@keyframes arcSpin{to{transform:rotate(360deg)}}
+
+.bg__rings{
+  position:absolute;
+  left:50%;
+  top:44%;
+  width:min(128vw, 820px);
+  aspect-ratio:1/1;
+  margin:-1px;
+  transform:translate(-50%,-50%);
+  opacity:.5;
+  background:radial-gradient(circle,
+    transparent 0 43.6%, rgba(127,91,255,.17) 43.8% 44.2%, transparent 44.6%,
+    transparent 55.4%, rgba(49,214,194,.11) 55.6% 55.9%, transparent 56.3%, transparent 100%);
+  animation:ringPulse 30s ease-in-out infinite;
+  will-change:transform,opacity;
+}
+@keyframes ringPulse{
+  0%,100%{transform:translate(-50%,-50%) scale(1);opacity:.5}
+  50%{transform:translate(-50%,-50%) scale(1.025);opacity:.7}
+}
+
+.bg__streak{
+  position:absolute;
+  left:-16%;
+  right:-16%;
+  top:4%;
+  height:64%;
+  background-size:cover;
+  background-position:center;
+  mix-blend-mode:screen;
+  opacity:.26;
+  animation:streakFloat 58s ease-in-out infinite alternate;
+  will-change:transform,opacity;
+}
+@keyframes streakFloat{
+  0%{transform:translate3d(-1%,.7%,0) scale(1.02);opacity:.2}
+  100%{transform:translate3d(1%,-.7%,0) scale(1.05);opacity:.28}
+}
+
+.bg__bokeh{position:absolute;inset:0}
+.bg__bokeh i{
+  position:absolute;
+  border-radius:50%;
+  background:radial-gradient(circle at 36% 32%, rgba(255,255,255,.85), rgba(197,140,255,.5) 32%, rgba(89,60,255,.16) 64%, transparent 76%);
+  will-change:transform,opacity;
+}
+.bg__bokeh i:nth-child(1){width:66px;height:66px;left:6%;top:22%;opacity:.26;animation:bokehA 44s ease-in-out infinite}
+.bg__bokeh i:nth-child(2){width:44px;height:44px;right:9%;top:31%;opacity:.3;animation:bokehB 52s ease-in-out infinite}
+.bg__bokeh i:nth-child(3){width:96px;height:96px;right:16%;bottom:14%;opacity:.16;animation:bokehA 62s ease-in-out infinite reverse}
+.bg__bokeh i:nth-child(4){width:30px;height:30px;left:19%;bottom:22%;opacity:.34;animation:bokehB 38s ease-in-out infinite}
+/* غبار ناعم بدل الكانفس: transform و opacity بس، مفيش شغل على المعالج كل فريم */
+.bg__bokeh i:nth-child(5){width:11px;height:11px;left:34%;top:13%;opacity:.5;animation:bokehB 48s ease-in-out infinite}
+.bg__bokeh i:nth-child(6){width:7px;height:7px;right:24%;top:56%;opacity:.45;animation:bokehA 56s ease-in-out infinite}
+.bg__bokeh i:nth-child(7){width:13px;height:13px;left:72%;bottom:33%;opacity:.32;animation:bokehB 64s ease-in-out infinite reverse}
+.bg__bokeh i:nth-child(8){width:6px;height:6px;left:13%;top:63%;opacity:.5;animation:bokehA 42s ease-in-out infinite}
+@keyframes bokehA{
+  0%,100%{transform:translate3d(0,0,0) scale(1)}
+  50%{transform:translate3d(7px,-10px,0) scale(1.07)}
+}
+@keyframes bokehB{
+  0%,100%{transform:translate3d(0,0,0) scale(1.03)}
+  50%{transform:translate3d(-8px,7px,0) scale(.97)}
+}
+
+/* لما التاب يبقى مخفي: كل الأنيميشن يقف (مش بس يتخفّف) */
+body.is-paused *,
+body.is-paused *::before,
+body.is-paused *::after{animation-play-state:paused!important}
+
+/* وضع الهدوء: الخلفية بتقف لحظة تقليب الصور عشان التنقل يبقى سلس */
+body.bg-quiet .bg__stars i,
+body.bg-quiet .bg__bokeh i,
+body.bg-quiet .bg__mesh,
+body.bg-quiet .bg__arcsSpin,
+body.bg-quiet .bg__rings,
+body.bg-quiet .bg__streak,
+body.bg-quiet .bg__floorGrid,
+body.bg-quiet .bg__grid,
+body.bg-quiet .bg__bloom,
+body.bg-quiet .bg__aurora{animation-play-state:paused!important}
+
+/* ---------- نجوم: لمعان + انزياح بطيء، transform و opacity بس ---------- */
+.bg__stars{
+  position:absolute;
+  inset:0;
+  overflow:hidden;
+  pointer-events:none;
+  contain:paint;
+}
+.bg__stars i{
+  position:absolute;
+  border-radius:50%;
+  background:radial-gradient(circle, #ffffff 0%, rgba(255,255,255,.95) 38%, rgba(178,162,255,.6) 66%, transparent 78%);
+  box-shadow:0 0 10px 2px rgba(206,196,255,.8), 0 0 22px 5px rgba(140,120,255,.35);
+  opacity:.6;
+  animation:starTwinkle 6s ease-in-out infinite alternate;
+  will-change:opacity;
+}
+.bg__stars i.big{
+  box-shadow:0 0 14px 3px rgba(220,212,255,.9), 0 0 30px 8px rgba(150,130,255,.45);
+}
+.bg__stars i.still{
+  animation:none!important;
+  will-change:auto;
+  opacity:.62;
+}
+.bg__stars i.drift{
+  animation:starTwinkle 7s ease-in-out infinite alternate, starDrift 110s linear infinite alternate;
+  will-change:opacity, transform;
+}
+@keyframes starTwinkle{
+  from{opacity:.34}
+  to{opacity:1}
+}
+@keyframes starDrift{
+  from{transform:translate3d(0,0,0)}
+  to{transform:translate3d(-24px,-32px,0)}
+}
+
+/* ================= شريط العدّاد ================= */
+.tally{
+  position:fixed;
+  top:0;
+  left:0;
+  right:0;
+  z-index:40;
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  gap:3px;
+  padding:calc(8px + env(safe-area-inset-top)) 14px 8px;
+  font-size:11px;
+  font-weight:700;
+  line-height:1.2;
+  color:rgba(238,236,249,.8);
+  background:linear-gradient(to bottom, rgba(2,9,15,.94), rgba(2,9,15,.62) 58%, rgba(2,9,15,0));
+  pointer-events:none;
+  -webkit-user-select:none;
+  user-select:none;
+}
+.tally::after{
+  content:'';
+  position:absolute;
+  left:8%;
+  right:8%;
+  bottom:0;
+  height:1px;
+  background:linear-gradient(90deg, transparent, rgba(49,214,194,.5) 16%, rgba(232,200,132,.62) 50%, rgba(247,231,192,.5) 84%, transparent);
+  opacity:.75;
+}
+/* الجملة الرئيسية في الشريط */
+.tally__phrase{
+  display:block;
+  text-align:center;
+  font-size:12.5px;
+  font-weight:800;
+  line-height:1.3;
+  letter-spacing:0;
+  color:#ffffff;
+  text-shadow:0 0 12px rgba(232,200,132,.55), 0 0 24px rgba(247,231,192,.35);
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+/* سطر التاريخ والعداد تحتها */
+.tally__meta{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  font-size:10.5px;
+  font-weight:700;
+  line-height:1.1;
+}
+.tally__since{
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  color:rgba(245,239,224,.55);
+  letter-spacing:0;
+}
+.tally__clock{
+  display:inline-flex;
+  align-items:baseline;
+  gap:1px;
+  direction:ltr;
+  flex:0 0 auto;
+  font-variant-numeric:tabular-nums;
+  font-feature-settings:"tnum" 1;
+}
+.tally__num{
+  font-size:11.5px;
+  font-weight:800;
+  color:#ffffff;
+  text-shadow:0 0 10px rgba(232,200,132,.55), 0 0 18px rgba(247,231,192,.35);
+}
+.tally__u{font-size:9.5px;font-weight:700;color:rgba(245,239,224,.5);margin:0 4px 0 3px}
+.tally__sep{font-size:10px;color:rgba(245,239,224,.42);margin:0 1px}
+
+/* ================= بوابة الكود ================= */
+.gate{
+  position:fixed;
+  inset:0;
+  z-index:20;
+  display:grid;
+  place-items:center;
+  padding:calc(78px + env(safe-area-inset-top)) 22px calc(28px + env(safe-area-inset-bottom));
+  transition:opacity .55s ease, transform .55s ease;
+}
+.gate.is-out{
+  opacity:0;
+  transform:scale(1.04);
+  pointer-events:none;
+}
+
+.gate__inner{
+  width:min(360px, 100%);
+  text-align:center;
+  animation:gateIn .8s cubic-bezier(.2,.7,.3,1) both;
+}
+@keyframes gateIn{
+  from{opacity:0;transform:translateY(14px)}
+  to{opacity:1;transform:none}
+}
+
+.gate__mark{
+  width:86px;
+  height:86px;
+  margin:0 auto 22px;
+  display:grid;
+  place-items:center;
+  animation:markFloat 5s ease-in-out infinite;
+  filter:drop-shadow(0 0 16px rgba(232,200,132,.55)) drop-shadow(0 0 34px rgba(247,231,192,.35));
+}
+@keyframes markFloat{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-6px)}
+}
+.gate__heart{width:100%;height:100%;overflow:visible}
+.gate__heartPath{
+  fill:none;
+  stroke:#f0d9a4;
+  stroke-width:4.2;
+  stroke-linejoin:round;
+  stroke-linecap:round;
+  filter:drop-shadow(0 0 6px rgba(232,200,132,.9));
+  stroke-dasharray:420;
+  stroke-dashoffset:420;
+  animation:markDraw 2.4s ease-out .2s forwards;
+}
+@keyframes markDraw{
+  0%{stroke-dashoffset:420}
+  55%{stroke-dashoffset:60;stroke:#f0d9a4}
+  100%{stroke-dashoffset:0;stroke:#31d6c2}
+}
+
+.gate__title{
+  font-size:clamp(26px, 8.4vw, 32px);
+  font-weight:800;
+  letter-spacing:-.4px;
+  line-height:1.25;
+  color:#ffffff;
+  text-shadow:0 0 14px rgba(232,200,132,.85), 0 0 38px rgba(232,200,132,.45), 0 0 70px rgba(247,231,192,.35);
+}
+.gate__sub{
+  margin-top:10px;
+  font-size:15px;
+  line-height:1.8;
+  color:var(--muted);
+  font-weight:400;
+}
+
+.gate__form{margin-top:30px}
+.code-wrap{
+  position:relative;
+  display:block;
+  cursor:text;
+}
+.code-row{
+  display:flex;
+  justify-content:center;
+  gap:11px;
+  direction:ltr;
+}
+.code-row.is-shake{
+  animation:shake .46s cubic-bezier(.36,.07,.19,.97) both;
+}
+@keyframes shake{
+  10%,90%{transform:translateX(-2px)}
+  20%,80%{transform:translateX(4px)}
+  30%,50%,70%{transform:translateX(-7px)}
+  40%,60%{transform:translateX(7px)}
+}
+
+.slot{
+  width:56px;
+  height:66px;
+  display:grid;
+  place-items:center;
+  font-size:27px;
+  font-weight:700;
+  color:#ffffff;
+  border-radius:17px;
+  background:linear-gradient(180deg, rgba(22,14,64,.94), rgba(10,6,33,.94));
+  border:1px solid var(--edge);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.07), 0 10px 24px -14px rgba(0,0,0,.9);
+  transition:border-color .18s ease, box-shadow .22s ease, color .18s ease, transform .18s ease;
+  font-variant-numeric:tabular-nums;
+}
+.slot.is-filled{
+  border-color:rgba(232,200,132,.55);
+  color:#ffffff;
+  text-shadow:0 0 14px rgba(232,200,132,.95);
+  box-shadow:inset 0 0 18px rgba(232,200,132,.12), 0 0 18px -4px rgba(232,200,132,.55);
+}
+.slot.is-active{
+  border-color:rgba(49,214,194,.7);
+  box-shadow:inset 0 0 18px rgba(49,214,194,.1), 0 0 22px -6px rgba(49,214,194,.7);
+}
+.slot.is-active::after{
+  content:'';
+  width:2px;
+  height:26px;
+  border-radius:2px;
+  background:var(--cyan);
+  box-shadow:0 0 10px var(--cyan);
+  animation:caret 1.1s steps(1,end) infinite;
+}
+.slot.is-active.is-filled::after{display:none}
+@keyframes caret{50%{opacity:0}}
+
+.slot.is-bad{
+  border-color:rgba(190,72,255,.85);
+  box-shadow:inset 0 0 18px rgba(186,60,255,.14), 0 0 22px -6px rgba(186,60,255,.7);
+}
+.slot.is-good{
+  border-color:rgba(49,214,194,.9);
+  box-shadow:inset 0 0 20px rgba(49,214,194,.16), 0 0 26px -4px rgba(49,214,194,.8);
+}
+
+.code-input{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  opacity:0;
+  border:0;
+  padding:0;
+  background:transparent;
+  color:transparent;
+  font-size:16px;
+  caret-color:transparent;
+  outline:none;
+}
+
+.btn{
+  width:100%;
+  margin-top:22px;
+  height:56px;
+  border:0;
+  border-radius:17px;
+  font-size:17px;
+  font-weight:700;
+  letter-spacing:.2px;
+  color:#ffffff;
+  letter-spacing:.3px;
+  text-shadow:0 1px 12px rgba(255,255,255,.45);
+  background:linear-gradient(105deg,#e8c884 0%,#c9a557 52%,#31d6c2 100%);
+  box-shadow:
+    0 18px 40px -16px rgba(232,200,132,.85),
+    0 8px 22px -12px rgba(49,214,194,.7),
+    inset 0 1px 0 rgba(255,255,255,.42),
+    inset 0 -1px 0 rgba(0,0,0,.18);
+  transition:transform .16s ease, box-shadow .2s ease, filter .2s ease;
+  cursor:pointer;
+}
+.btn:active{
+  transform:translateY(1px) scale(.994);
+  box-shadow:0 10px 22px -14px rgba(232,200,132,.7), inset 0 1px 0 rgba(255,255,255,.28);
+}
+.btn:focus-visible{outline:2px solid rgba(49,214,194,.9);outline-offset:3px}
+
+.gate__err{
+  margin-top:14px;
+  font-size:14px;
+  color:#c35dff;
+  opacity:0;
+  transform:translateY(-4px);
+  transition:opacity .2s ease, transform .2s ease;
+  min-height:20px;
+}
+.gate__err.is-shown{opacity:1;transform:none}
+
+/* ================= شاشة التحميل ================= */
+.loader{
+  position:fixed;
+  inset:0;
+  z-index:30;
+  display:grid;
+  place-items:center;
+  padding:calc(74px + env(safe-area-inset-top)) 24px 24px;
+  opacity:0;
+  visibility:hidden;
+  transition:opacity .5s ease, visibility .5s;
+}
+.loader.is-on{opacity:1;visibility:visible}
+.loader.is-off{opacity:0;visibility:hidden}
+
+.loader__inner{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:30px;
+}
+.loader__stage{
+  position:relative;
+  width:min(66vw, 264px);
+  aspect-ratio:1/1;
+  display:grid;
+  place-items:center;
+}
+
+.assembly{
+  width:100%;
+  height:100%;
+  overflow:visible;
+  transform-origin:50% 50%;
+}
+.assembly.is-beat{animation:beat .95s cubic-bezier(.2,.7,.3,1)}
+@keyframes beat{
+  0%{transform:scale(1)}
+  16%{transform:scale(1.12)}
+  32%{transform:scale(.985)}
+  48%{transform:scale(1.06)}
+  66%{transform:scale(.998)}
+  100%{transform:scale(1)}
+}
+
+/* هالة القلب: عنصر لوحده بـ opacity/transform بس، مش جوه SVG بيتعاد رسمه */
+.loader__core{
+  position:absolute;
+  left:50%;
+  top:50%;
+  width:66%;
+  aspect-ratio:1/1;
+  transform:translate(-50%,-50%) scale(.9);
+  border-radius:50%;
+  background:radial-gradient(circle,
+    rgba(232,200,132,.95) 0%, rgba(232,200,132,.5) 34%,
+    rgba(247,231,192,.26) 58%, transparent 74%);
+  filter:blur(6px);
+  opacity:0;
+  pointer-events:none;
+  will-change:transform,opacity;
+}
+.assembly__fill{
+  fill:url(#fillGrad);
+  opacity:0;
+}
+.assembly__ghost{
+  fill:none;
+  stroke:rgba(174,160,255,.055);
+  stroke-width:1.1;
+  stroke-linejoin:round;
+}
+.assembly__weld{
+  fill:none;
+  stroke:url(#weldGrad);
+  stroke-width:2.6;
+  stroke-linejoin:round;
+  stroke-linecap:round;
+}
+/* هالة ثابتة تحت الخط: blur مرة واحدة بدل drop-shadow بيعيد الرسم كل فريم */
+.assemblyGlow{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  pointer-events:none;
+  opacity:.5;
+  filter:blur(4px);
+}
+.assembly__weldGlow{
+  fill:none;
+  stroke:url(#weldGradGlow);
+  stroke-width:6;
+  stroke-linejoin:round;
+  stroke-linecap:round;
+}
+.assembly__shards{
+  /* من غير drop-shadow: كان بيعيد رسم الجروب كله كل فريم */
+}
+.assembly__shards g{
+  stroke-linecap:round;
+  will-change:transform,opacity;
+}
+
+.loader__flash{
+  position:absolute;
+  inset:0;
+  border-radius:50%;
+  border:1.5px solid rgba(49,214,194,.85);
+  opacity:0;
+  pointer-events:none;
+}
+.loader__flash.is-go{animation:flashOut .85s cubic-bezier(.16,.84,.44,1) forwards}
+@keyframes flashOut{
+  0%{opacity:.9;transform:scale(.55)}
+  100%{opacity:0;transform:scale(1.65)}
+}
+
+.loader__meta{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:12px;
+}
+.loader__bar{
+  width:172px;
+  height:3px;
+  border-radius:999px;
+  background:rgba(255,255,255,.09);
+  overflow:hidden;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.04);
+}
+.loader__fill{
+  display:block;
+  width:100%;
+  height:100%;
+  border-radius:999px;
+  background:linear-gradient(90deg,#31d6c2,#d8b877 55%,#e8c884);
+  box-shadow:0 0 12px rgba(232,200,132,.9);
+  /* scaleX بدل width: مفيش layout كل فريم */
+  transform:scaleX(0);
+  transform-origin:0 50%;
+  transition:transform .18s linear;
+  will-change:transform;
+}
+.loader__pct{
+  font-size:12.5px;
+  letter-spacing:.06em;
+  color:var(--muted);
+  direction:ltr;
+  font-variant-numeric:tabular-nums;
+  font-weight:700;
+}
+
+/* ================= الموقع ================= */
+.site{
+  position:relative;
+  z-index:10;
+  min-height:100svh;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-start;
+  align-items:center;
+  padding:calc(74px + env(safe-area-inset-top)) 22px calc(58px + env(safe-area-inset-bottom));
+  opacity:0;
+  transform:translateY(10px);
+}
+.site.is-in{
+  opacity:1;
+  transform:none;
+  transition:opacity .9s ease, transform .9s cubic-bezier(.2,.7,.3,1);
+}
+
+.hero{width:100%;display:grid;place-items:center;margin-top:auto}
+
+.hero__heartWrap{
+  width:min(30vw, 120px);
+  margin:0 auto;
+  cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+}
+.hero__heartWrap:focus-visible{outline:2px solid rgba(49,214,194,.8);outline-offset:10px;border-radius:24px}
+.hero__heart{
+  width:100%;
+  height:auto;
+  overflow:visible;
+  animation:heroPulse 6.4s ease-in-out infinite;
+  transform-origin:50% 50%;
+}
+.hero__heartWrap.is-beat .hero__heart{animation:beat .9s cubic-bezier(.2,.7,.3,1)}
+@keyframes heroPulse{
+  0%,100%{transform:scale(1)}
+  50%{transform:scale(1.028)}
+}
+.hero__glow{
+  fill:#e8c884;
+  opacity:.5;
+  filter:blur(14px);
+}
+.hero__fill{fill:url(#heroFillGrad)}
+.hero__line{
+  fill:none;
+  stroke:url(#heroLineGrad);
+  stroke-width:1.7;
+  stroke-linejoin:round;
+}
+
+
+/* ================= الرسائل الخمس ================= */
+.messages{
+  position:relative;
+  width:min(432px,100%);
+  margin:20px auto auto;
+  display:flex;
+  flex-direction:column;
+  gap:9px;
+}
+.msg{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:11px 14px;
+  border-radius:19px;
+  background:linear-gradient(160deg, rgba(21,13,64,.96), rgba(8,5,27,.95));
+  border:1px solid rgba(142,120,255,.28);
+  border-top-color:rgba(255,255,255,.14);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.05), 0 20px 44px -28px rgba(0,0,0,.95);
+  opacity:0;
+  transform:translateY(18px) scale(.985);
+  transition:opacity .62s cubic-bezier(.2,.7,.3,1), transform .62s cubic-bezier(.2,.7,.3,1);
+  will-change:opacity, transform;
+}
+.msg.is-shown{opacity:1;transform:none}
+
+/* بانر الصورة: بعرض الكارت، قص سينمائي على الوشوش */
+.msg{--banner-h:118px}
+.msg__banner{display:none}
+.msg.has-img{
+  flex-direction:column;
+  align-items:stretch;
+  gap:9px;
+  position:relative;
+}
+.msg.has-img .msg__banner{
+  display:block;
+  position:relative;
+  width:100%;
+  height:var(--banner-h);
+  border-radius:14px;
+  overflow:hidden;
+  background:#08051f;
+}
+.msg__banner img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:54% 46%;
+  display:block;
+}
+.msg.has-img .msg__banner::after{
+  content:'';
+  position:absolute;
+  inset:0;
+  border-radius:inherit;
+  pointer-events:none;
+  box-shadow:
+    inset 0 0 0 1px rgba(255,255,255,.10),
+    inset 0 -30px 34px -24px rgba(2,9,15,.92),
+    inset 0 26px 34px -26px rgba(2,9,15,.7);
+}
+.msg.has-img .msg__body{width:100%}
+.msg.has-img .msg__frame{display:none}
+
+
+/* صور الرسالة: كاروسيل — صورة واحدة كبيرة في المرة */
+.msg__gallery{display:none}
+.msg.has-gallery{
+  flex-direction:column;
+  align-items:stretch;
+  gap:9px;
+  position:relative;
+}
+.msg.has-gallery .msg__gallery{
+  display:block;
+  width:100%;
+  position:relative;
+}
+.car__frame{
+  position:relative;
+  width:100%;
+}
+.car__viewport{
+  position:relative;
+  width:100%;
+  height:390px;
+  transition:height .34s ease;
+  border-radius:14px;
+  overflow-x:auto;
+  overflow-y:hidden;
+  scroll-snap-type:x mandatory;
+  overscroll-behavior-x:contain;
+  direction:ltr;
+  scrollbar-width:none;
+  background:#0a0422;
+  box-shadow:
+    inset 0 0 0 1px rgba(255,255,255,.14),
+    0 18px 36px -26px #000;
+}
+.car__viewport::-webkit-scrollbar{display:none}
+.car__track{
+  display:flex;
+  gap:7px;
+  height:100%;
+  width:100%;
+}
+.car__slide{
+  flex:0 0 92%;
+  height:100%;
+  padding:0;
+  border:0;
+  background:none;
+  display:block;
+  scroll-snap-align:center;
+  scroll-snap-stop:always;
+  cursor:zoom-in;
+  -webkit-tap-highlight-color:transparent;
+}
+.car__slide img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:50% 50%;
+  display:block;
+  pointer-events:none;
+}
+.car__slide:focus-visible{outline:2px solid rgba(186,176,255,.85);outline-offset:-3px}
+
+.car__bar{
+  display:flex;
+  direction:ltr;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  margin-top:9px;
+}
+.car__arrow{
+  flex:0 0 auto;
+  width:30px;
+  height:30px;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  padding:0 0 2px;
+  border:1px solid rgba(255,255,255,.24);
+  background:rgba(10,4,26,.6);
+  color:#f6f2e6;
+  font-size:18px;
+  line-height:1;
+  cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+  transition:opacity .22s ease, background .22s ease;
+}
+.car__arrow:active{background:rgba(96,72,220,.5)}
+.car__arrow[disabled]{opacity:.22;pointer-events:none}
+
+.car__zoom{
+  position:absolute;
+  top:8px;
+  left:8px;
+  z-index:4;
+  display:inline-flex;
+  align-items:center;
+  gap:4px;
+  padding:3px 8px 4px;
+  border-radius:999px;
+  font-size:10.5px;
+  line-height:1;
+  color:#f6f2e6;
+  background:rgba(2,9,15,.66);
+  border:1px solid rgba(255,255,255,.16);
+  pointer-events:none;
+}
+.car__zoom svg{
+  width:10px;
+  height:10px;
+  display:block;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:2;
+  stroke-linecap:round;
+}
+
+.car__dots{
+  display:flex;
+  direction:ltr;
+  align-items:center;
+  justify-content:center;
+  gap:6px;
+}
+.car__dots i{
+  width:5px;
+  height:5px;
+  border-radius:999px;
+  background:rgba(245,239,224,.26);
+  cursor:pointer;
+  transition:width .25s ease, background .25s ease;
+}
+.car__dots i.on{
+  width:17px;
+  background:rgba(208,198,255,.92);
+}
+
+.car__count{
+  position:absolute;
+  top:34px;
+  inset-inline-start:8px;
+  z-index:4;
+  padding:2px 7px 3px;
+  border-radius:999px;
+  font-size:10.5px;
+  line-height:1.25;
+  letter-spacing:.3px;
+  color:#f6f2e6;
+  background:rgba(2,9,15,.66);
+  border:1px solid rgba(255,255,255,.16);
+  pointer-events:none;
+}
+.car__hint{
+  display:block;
+  text-align:center;
+  font-size:11px;
+  color:rgba(245,239,224,.58);
+  margin-top:7px;
+  max-height:22px;
+  opacity:1;
+  transition:opacity .4s ease, max-height .4s ease, margin .4s ease;
+}
+.car__hint.is-gone{
+  opacity:0;
+  max-height:0;
+  margin-top:0;
+  overflow:hidden;
+}
+.msg.has-gallery .msg__body{width:100%}
+.msg.has-gallery .msg__frame{display:none}
+
+/* شيب قلوب الترتيب فوق البانر أو الكاروسيل */
+.msg__banner .msg__media,
+.msg__gallery .msg__media{
+  position:absolute;
+  top:8px;
+  inset-inline-start:8px;
+  z-index:3;
+  padding:3px 7px;
+  border-radius:999px;
+  background:rgba(2,9,15,.62);
+  border:1px solid rgba(255,255,255,.14);
+  box-shadow:0 6px 16px -10px #000;
+}
+
+/* تكبير الصورة */
+.lightbox{
+  position:fixed;
+  inset:0;
+  z-index:70;
+  display:grid;
+  place-items:center;
+  padding:18px;
+  background:rgba(5,2,12,.94);
+  animation:lbIn .22s ease both;
+}
+.lightbox[hidden]{display:none}
+.lightbox img{
+  max-width:100%;
+  max-height:100%;
+  border-radius:16px;
+  box-shadow:0 30px 60px -30px #000, 0 0 0 1px rgba(255,255,255,.14);
+}
+@keyframes lbIn{from{opacity:0}to{opacity:1}}
+
+/* صورة الرسالة + مرتبة القلوب الصغيرة (١ لـ ٥) */
+.msg__media{
+  flex:0 0 auto;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:3px;
+}
+.msg__frame{
+  width:58px;
+  height:58px;
+  display:grid;
+  place-items:center;
+  border-radius:15px;
+  overflow:hidden;
+  color:rgba(245,239,224,.4);
+  border:1px solid rgba(142,120,255,.32);
+  background-color:rgba(13,8,39,.9);
+  background-image:linear-gradient(150deg, rgba(50,32,132,.9), rgba(14,9,43,.92));
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+  box-shadow:
+    0 14px 26px -16px rgba(232,200,132,.85),
+    inset 0 1px 0 rgba(255,255,255,.14);
+  transition:border-color .3s ease, box-shadow .3s ease;
+}
+.msg__frame.has-img{
+  border-color:rgba(255,255,255,.2);
+  background-image:none;
+  box-shadow:0 14px 28px -16px rgba(232,200,132,.75), inset 0 0 0 1px rgba(255,255,255,.06);
+}
+.msg__frame.has-img .msg__ph{display:none}
+.msg__ph{width:22px;height:22px}
+.msg__rank{
+  width:56px;
+  height:18px;
+  display:grid;
+  place-items:center;
+}
+.rank{width:56px;height:18px;opacity:.85}
+.rk--off{opacity:.2}
+
+.msg__body{
+  position:relative;
+  flex:1 1 auto;
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  padding-inline-start:15px;
+}
+.msg__body::before{
+  content:'';
+  position:absolute;
+  inset-inline-start:0;
+  top:2px;
+  bottom:2px;
+  width:2px;
+  border-radius:2px;
+  background:linear-gradient(180deg,#e8c884,#d8b877 52%,#31d6c2);
+  opacity:.6;
+  box-shadow:0 0 9px rgba(232,200,132,.4);
+}
+/* قلب صغير في آخر الخط كزخرفة */
+.msg__body::after{
+  content:'';
+  position:absolute;
+  inset-inline-start:-3px;
+  bottom:-2px;
+  width:9px;
+  height:9px;
+  opacity:.7;
+  background:center/contain no-repeat
+    url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 20.4C7.2 17 4.4 14.2 4.4 10.8A4.2 4.2 0 0 1 12 8a4.2 4.2 0 0 1 7.6 2.8c0 3.4-2.8 6.2-7.6 9.6z' fill='%23ff6ec7'/%3E%3C/svg%3E");
+}
+.msg__title{
+  font-size:15.5px;
+  font-weight:800;
+  letter-spacing:-.1px;
+  color:#ffffff;
+  text-shadow:0 0 16px rgba(232,200,132,.35);
+}
+.msg__line{
+  display:block;
+  height:7px;
+  border-radius:999px;
+  background:linear-gradient(90deg, rgba(255,255,255,.17), rgba(255,255,255,.045));
+}
+.msg__line--short{width:44%}
+.msg__text{
+  font-size:14.5px;
+  line-height:1.85;
+  font-weight:500;
+  letter-spacing:.1px;
+  color:rgba(244,243,251,.92);
+  text-shadow:0 1px 0 rgba(0,0,0,.22);
+  text-wrap:pretty;
+}
+/* خيط نيون صغير تحت النص */
+.msg__text::after{
+  content:'';
+  display:block;
+  width:34px;
+  height:1px;
+  margin-top:10px;
+  border-radius:2px;
+  background:linear-gradient(90deg, rgba(232,200,132,.9), rgba(49,214,194,.45));
+  box-shadow:0 0 8px rgba(232,200,132,.45);
+}
+
+@media (prefers-reduced-motion:reduce){
+  .msg{transition-duration:.01ms;transform:none}
+}
+
+/* ================= زرار القلب (التالي) ================= */
+.next{
+  position:absolute;
+  left:50%;
+  top:0;
+  margin:0;
+  transform:translateX(-50%);
+  z-index:16;
+  width:78px;
+  height:78px;
+  padding:0;
+  border:0;
+  background:none;
+  opacity:0;
+  pointer-events:none;
+  transition:opacity .5s ease;
+  -webkit-tap-highlight-color:transparent;
+  cursor:pointer;
+}
+.next.is-on{opacity:1;pointer-events:auto}
+.next__heart{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  filter:drop-shadow(0 10px 24px rgba(232,200,132,.45)) drop-shadow(0 0 18px rgba(247,231,192,.35));
+  animation:nextPulse 3.8s ease-in-out infinite;
+  transform-origin:50% 55%;
+}
+.next__label{
+  position:absolute;
+  left:0;
+  right:0;
+  top:45%;
+  transform:translateY(-50%);
+  font-size:12px;
+  font-weight:800;
+  color:#ffffff;
+  letter-spacing:.2px;
+  text-shadow:0 1px 7px rgba(25,2,58,.6);
+  pointer-events:none;
+}
+.next:active .next__heart{animation:none;transform:scale(.95)}
+.next:focus-visible{outline:none}
+.next:focus-visible .next__heart{filter:drop-shadow(0 0 4px rgba(49,214,194,.95)) drop-shadow(0 10px 24px rgba(232,200,132,.45))}
+@keyframes nextPulse{
+  0%,100%{transform:scale(1)}
+  50%{transform:scale(1.035)}
+}
+
+.nojs{
+  position:fixed;
+  inset:auto 0 0 0;
+  z-index:99;
+  padding:16px;
+  text-align:center;
+  font-size:14px;
+  background:#080129;
+  color:#f6f2e6;
+}
+
+/* ================= موبايل صغير / تابلت ================= */
+@media (max-height:700px){
+  .site{padding-top:calc(44px + env(safe-area-inset-top));padding-bottom:calc(26px + env(safe-area-inset-bottom))}
+  .hero__heartWrap{width:min(21vw,84px)}
+  .messages{margin-top:9px;gap:5px}
+  .msg{padding:8px 11px;gap:9px;border-radius:16px}
+  .msg{--banner-h:96px}
+  .msg__frame{width:47px;height:47px;border-radius:13px}
+  .msg__ph{width:17px;height:17px}
+  .msg__rank{height:14px}
+  .rank{height:14px;width:44px}
+  .msg__media{gap:2px}
+  .next{width:62px;height:62px}
+  .next__label{font-size:11px}
+  .msg__body{gap:5px;padding-inline-start:12px}
+  .msg__title{font-size:14px;line-height:1.72}
+  .msg__line{height:6px}
+  .tally{font-size:10.5px;padding-left:10px;padding-right:10px}
+  .tally__num{font-size:11.5px}
+}
+
+@media (max-width:360px){
+  .slot{width:50px;height:60px;font-size:24px;border-radius:15px}
+  .code-row{gap:8px}
+  .tally{font-size:10.5px;padding-left:10px;padding-right:10px}
+  .tally__num{font-size:11.5px}
+}
+@media (min-width:600px){
+  .loader__stage{width:300px}
+  .hero__heartWrap{width:260px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .bg__bloom,.bg__aurora,.bg__floor,.gate__mark,.gate__inner,.hero__heart,.hero__hint,
+  .bg__mesh,.bg__arcsSpin,.bg__rings,.bg__streak,.bg__bokeh i,.bg__stars i,.next__heart{animation:none}
+  .bg__floor{opacity:.55}
+  .hero__heartWrap.is-beat .hero__heart{animation:beat .9s cubic-bezier(.2,.7,.3,1)}
+}
+
+/* ================= شاشة الخمس قلوب ================= */
+.pick{
+  position:fixed;
+  inset:0;
+  z-index:62;
+  display:none;
+  opacity:1;
+  transition:opacity .42s ease;
+}
+.pick.is-on{display:block}
+.pick.is-out{opacity:0}
+.pick__field{
+  position:absolute;
+  inset:0;
+}
+.pick__heart{
+  position:absolute;
+  padding:0;
+  border:0;
+  background:none;
+  cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+  animation:pickFloat 5.2s ease-in-out infinite alternate;
+  will-change:transform;
+}
+.pick__heart svg{
+  width:100%;
+  height:100%;
+  display:block;
+  filter:drop-shadow(0 0 9px currentColor) drop-shadow(0 0 20px currentColor);
+}
+.pick__heart::before{
+  content:'';
+  position:absolute;
+  inset:-46%;
+  border-radius:50%;
+  background:radial-gradient(circle, currentColor 0%, transparent 62%);
+  opacity:.22;
+  pointer-events:none;
+}
+.pick__heart.is-dim{opacity:.16;transition:opacity .45s ease}
+.pick__heart.is-win{
+  animation:pickWin 1s cubic-bezier(.2,.8,.3,1) both;
+  z-index:2;
+}
+.pick__heart.is-win svg{
+  filter:drop-shadow(0 0 16px currentColor) drop-shadow(0 0 34px currentColor);
+}
+.pick__heart.is-win::after{
+  content:'';
+  position:absolute;
+  inset:-30%;
+  border-radius:50%;
+  border:2px solid currentColor;
+  animation:pickRing .9s ease-out both;
+}
+@keyframes pickFloat{
+  from{transform:translate3d(0,-7px,0)}
+  to{transform:translate3d(0,9px,0)}
+}
+@keyframes pickWin{
+  0%{transform:scale(1)}
+  32%{transform:scale(1.36)}
+  62%{transform:scale(1.12)}
+  100%{transform:scale(1.22)}
+}
+@keyframes pickRing{
+  from{opacity:.9;transform:scale(.7)}
+  to{opacity:0;transform:scale(1.5)}
+}
+.pick__hint{
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:11%;
+  margin:0;
+  text-align:center;
+  font-size:13px;
+  color:rgba(245,239,224,.72);
+  letter-spacing:.2px;
+}
+
+/* ================= دخول وخروج كل رسالة بشكل مختلف ================= */
+.msg.is-past{
+  opacity:.58;
+  transform:scale(.994);
+  transition:opacity .5s ease, transform .5s ease;
+}
+
+@media (prefers-reduced-motion: no-preference){
+  /* ١ — البانر يطلع لفوق مع لمعة ضوء، والنص بعده */
+  .msg[data-slot="1"].is-shown .msg__banner{
+    animation:m1Banner .82s cubic-bezier(.2,.76,.24,1) both;
+  }
+  .msg[data-slot="1"].is-shown .msg__banner::before{
+    content:'';
+    position:absolute;
+    top:-25%;
+    bottom:-25%;
+    left:-40%;
+    width:60%;
+    background:linear-gradient(100deg, transparent 20%, rgba(255,255,255,.34) 50%, transparent 80%);
+    transform:translateX(0);
+    animation:m1Sweep 1.15s .18s cubic-bezier(.3,.6,.3,1) both;
+    pointer-events:none;
+    z-index:2;
+  }
+  .msg[data-slot="1"].is-shown .msg__body{
+    animation:m1Text .7s .3s ease both;
+  }
+
+  /* ٢ — الكارت يدخل من الجناب والنص وراه */
+  .msg[data-slot="2"].is-shown{
+    animation:m2In .74s cubic-bezier(.2,.78,.24,1) both;
+  }
+  .msg[data-slot="2"].is-shown .msg__body{
+    animation:m1Text .62s .34s ease both;
+  }
+
+  /* ٣ — يكبّر من نص الحجم مع نبضة إضاءة */
+  .msg[data-slot="3"].is-shown{
+    animation:m3In .82s cubic-bezier(.18,.82,.3,1) both, m3Glow 1.25s ease both;
+  }
+
+  /* ٤ — النص بيتكشف حرف ورا حرف من اليمين */
+  .msg[data-slot="4"].is-shown .msg__body{
+    animation:m4Type 1.15s steps(26, end) both;
+  }
+  .msg[data-slot="4"].is-shown{
+    animation:m1Text .5s ease both;
+  }
+
+  /* ٥ — يطلع بهدوء مع نبضة هالة */
+  .msg[data-slot="5"].is-shown{
+    animation:m5In 1s cubic-bezier(.2,.7,.3,1) both, m5Glow 1.6s ease both;
+  }
+
+  /* قلب «التالي» له دخول مختلف */
+  .next.is-on .next__heart{
+    animation:nextPop .62s cubic-bezier(.2,.9,.3,1) both;
+  }
+}
+
+@keyframes m1Banner{
+  from{opacity:0;transform:translateY(18px) scale(.975)}
+  to{opacity:1;transform:none}
+}
+@keyframes m1Sweep{
+  from{transform:translateX(0)}
+  to{transform:translateX(320%)}
+}
+@keyframes m1Text{
+  from{opacity:0;transform:translateY(11px)}
+  to{opacity:1;transform:none}
+}
+@keyframes m2In{
+  from{opacity:0;transform:translateX(38px)}
+  to{opacity:1;transform:none}
+}
+@keyframes m3In{
+  0%{opacity:0;transform:scale(.9)}
+  62%{opacity:1;transform:scale(1.018)}
+  100%{opacity:1;transform:scale(1)}
+}
+@keyframes m3Glow{
+  0%{box-shadow:0 0 0 0 rgba(232,200,132,0)}
+  40%{box-shadow:0 0 26px 2px rgba(232,200,132,.45)}
+  100%{box-shadow:0 0 0 0 rgba(232,200,132,0)}
+}
+@keyframes m4Type{
+  from{clip-path:inset(0 0 0 100%)}
+  to{clip-path:inset(0 0 0 0)}
+}
+@keyframes m5In{
+  from{opacity:0;transform:translateY(26px)}
+  to{opacity:1;transform:none}
+}
+@keyframes m5Glow{
+  0%{box-shadow:0 0 0 0 rgba(49,214,194,0)}
+  45%{box-shadow:0 0 30px 3px rgba(49,214,194,.42)}
+  100%{box-shadow:0 0 0 0 rgba(49,214,194,0)}
+}
+@keyframes nextPop{
+  0%{opacity:0;transform:scale(.55)}
+  55%{opacity:1;transform:scale(1.12)}
+  100%{opacity:1;transform:scale(1)}
+}
+
+/* ================= شاشة القلوب بقت جزء من الصفحة: خمس قلوب مترتبين ================= */
+.pick{
+  position:relative;
+  inset:auto;
+  z-index:1;
+  display:none;
+  margin:26px auto 0;
+  width:min(432px,100%);
+  text-align:center;
+}
+.pick.is-on{display:block}
+.pick__field{
+  position:relative;
+  inset:auto;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  align-items:center;
+  gap:22px 20px;
+  max-width:284px;
+  margin:0 auto;
+  padding:8px 0;
+}
+.pick__heart{
+  position:relative;
+  left:auto;
+  top:auto;
+  width:76px;
+  height:76px;
+}
+.pick__hint{
+  position:static;
+  inset:auto;
+  bottom:auto;
+  margin:16px 0 0;
+}
+.pick__tick{
+  position:absolute;
+  right:-3px;
+  top:-3px;
+  width:20px;
+  height:20px;
+  border-radius:50%;
+  background:rgba(10,6,30,.92);
+  border:1.4px solid currentColor;
+  font-size:11px;
+  line-height:17px;
+  font-weight:800;
+  display:none;
+}
+.pick__heart.is-done{opacity:.42;transition:opacity .45s ease}
+.pick__heart.is-done svg{filter:drop-shadow(0 0 5px currentColor)}
+.pick__heart.is-done .pick__tick{display:block}
+.pick.is-all .pick__heart{
+  opacity:1;
+  animation:pickFloat 5.2s ease-in-out infinite alternate, pickAllGlow 2.8s ease-in-out infinite;
+}
+@keyframes pickAllGlow{
+  0%,100%{filter:brightness(1)}
+  50%{filter:brightness(1.55)}
+}
+
+/* الرسايل: واحدة بس ظاهرة في المرة */
+.msg{display:none}
+.msg.is-live{display:flex}
+#messages .msg.is-out{animation:msgOut .36s cubic-bezier(.4,0,.7,.2) both}
+@keyframes msgOut{
+  from{opacity:1;transform:none}
+  to{opacity:0;transform:translateY(-10px) scale(.985)}
+}
+
+/* كارت لسه من غير نص ولا صورة: نضيف ومتوسّط، من غير أي حاجة وهمية */
+.msg__body:empty{display:none}
+.msg.is-empty{
+  justify-content:center;
+  min-height:92px;
+  padding:16px 14px;
+}
+.msg.is-empty .msg__media{margin:0 auto}
+
+/* ================= كارت الجملة بعد الباسورد: إطار مزخرف ================= */
+.note{
+  position:fixed;
+  inset:0;
+  z-index:70;
+  display:none;
+  align-items:center;
+  justify-content:center;
+  padding:calc(66px + env(safe-area-inset-top)) 20px calc(26px + env(safe-area-inset-bottom));
+  transition:opacity .5s ease, transform .5s ease;
+}
+.note.is-on{display:flex}
+.note.is-out{opacity:0;transform:scale(.985);pointer-events:none}
+.note__wrap{
+  width:min(392px,100%);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:24px;
+}
+.note.is-on .note__wrap{animation:noteFade .55s ease both}
+@keyframes noteFade{from{opacity:0}to{opacity:1}}
+
+.note__frame{
+  position:relative;
+  width:100%;
+  padding:2px;
+  border-radius:27px;
+  background:linear-gradient(150deg, rgba(182,92,255,.95), rgba(49,214,194,.92) 38%, rgba(255,60,160,.58) 68%, rgba(232,200,132,.95));
+  box-shadow:
+    0 0 0 1px rgba(255,255,255,.10),
+    0 0 30px -4px rgba(130,70,255,.8),
+    0 0 62px -14px rgba(49,214,194,.6),
+    0 28px 64px -34px rgba(0,0,0,.95);
+  animation:noteFrameIn .95s cubic-bezier(.2,.8,.3,1) both;
+}
+@keyframes noteFrameIn{
+  from{opacity:0;transform:translateY(20px) scale(.965)}
+  to{opacity:1;transform:none}
+}
+.note__inner{
+  position:relative;
+  border-radius:25px;
+  padding:40px 24px 36px;
+  background:
+    radial-gradient(120% 90% at 50% 0%, rgba(120,60,255,.30), transparent 62%),
+    linear-gradient(165deg, rgba(26,15,74,.96), rgba(8,5,28,.97));
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.10),
+    inset 0 0 46px -12px rgba(232,200,132,.55);
+  overflow:hidden;
+}
+.note__orn{
+  position:absolute;
+  width:24px;
+  height:24px;
+  border:1.6px solid rgba(198,162,255,.9);
+  pointer-events:none;
+  filter:drop-shadow(0 0 6px rgba(232,200,132,.85));
+}
+.note__orn--1{top:11px;left:11px;border-right:0;border-bottom:0;border-top-left-radius:11px}
+.note__orn--2{top:11px;right:11px;border-left:0;border-bottom:0;border-top-right-radius:11px}
+.note__orn--3{bottom:11px;left:11px;border-right:0;border-top:0;border-bottom-left-radius:11px}
+.note__orn--4{bottom:11px;right:11px;border-left:0;border-top:0;border-bottom-right-radius:11px}
+
+.note__shine{
+  position:absolute;
+  top:-30%;
+  bottom:-30%;
+  left:-45%;
+  width:55%;
+  background:linear-gradient(100deg, transparent 22%, rgba(255,255,255,.22) 50%, transparent 78%);
+  opacity:0;
+  pointer-events:none;
+}
+.note.is-on .note__shine{animation:noteShine 1.6s .25s ease both}
+@keyframes noteShine{
+  0%{opacity:0;transform:translateX(0)}
+  18%{opacity:1}
+  100%{opacity:0;transform:translateX(330%)}
+}
+
+.note__text{
+  position:relative;
+  margin:0;
+  text-align:center;
+  font-family:var(--font);
+  font-weight:500;
+  font-size:19px;
+  line-height:2.02;
+  letter-spacing:.15px;
+  color:#f6f2e6;
+  text-shadow:0 0 20px rgba(232,200,132,.45), 0 1px 0 rgba(0,0,0,.4);
+}
+.note__ln{display:block;opacity:0;transform:translateY(11px)}
+.note.is-on .note__ln{animation:noteLn .8s cubic-bezier(.2,.8,.3,1) both}
+.note.is-on .note__ln:nth-child(1){animation-delay:.42s}
+.note.is-on .note__ln:nth-child(2){animation-delay:.82s}
+.note.is-on .note__ln:nth-child(3){animation-delay:1.22s}
+.note.is-on .note__ln:nth-child(4){animation-delay:1.62s}
+@keyframes noteLn{
+  from{opacity:0;transform:translateY(11px)}
+  to{opacity:1;transform:none}
+}
+
+.note__go{
+  position:relative;
+  width:62px;
+  height:62px;
+  padding:0;
+  border:0;
+  background:none;
+  cursor:pointer;
+  opacity:0;
+  transform:scale(.72);
+  transition:opacity .55s ease, transform .55s cubic-bezier(.2,.9,.3,1);
+  -webkit-tap-highlight-color:transparent;
+}
+.note__go.is-on{
+  opacity:1;
+  transform:scale(1);
+  animation:noteGoPulse 2.4s ease-in-out infinite;
+}
+.note__go svg{
+  width:100%;
+  height:100%;
+  display:block;
+  filter:drop-shadow(0 0 13px rgba(232,200,132,.9)) drop-shadow(0 12px 24px rgba(49,214,194,.45));
+}
+@keyframes noteGoPulse{
+  0%,100%{transform:scale(1)}
+  50%{transform:scale(1.12)}
+}
+
+.note__rule{
+  display:block;
+  width:128px;
+  height:10px;
+  margin:20px auto 0;
+  position:relative;
+}
+.note__rule::before{
+  content:'';
+  position:absolute;
+  left:0;right:0;top:4px;height:1px;
+  background:linear-gradient(90deg, transparent, rgba(190,150,255,.85), transparent);
+}
+.note__rule::after{
+  content:'';
+  position:absolute;
+  left:50%;top:0;
+  width:9px;height:9px;
+  margin-left:-4.5px;
+  transform:rotate(45deg);
+  border:1.4px solid rgba(202,168,255,.95);
+  background:rgba(20,10,60,.9);
+  box-shadow:0 0 8px rgba(232,200,132,.8);
+}
+.note__text{max-width:100%}
+
+/* ================= تلات أقسام ================= */
+.msg--sec{
+  flex-direction:column;
+  align-items:stretch;
+  gap:12px;
+  padding:14px;
+}
+.sec__title{
+  margin:2px 0 2px;
+  text-align:center;
+  font-size:15px;
+  font-weight:700;
+  letter-spacing:.2px;
+  color:#f6f2e6;
+  text-shadow:0 0 16px rgba(232,200,132,.45);
+}
+.sec__blank{
+  display:grid;
+  place-items:center;
+  min-height:236px;
+  border-radius:18px;
+  border:1px dashed rgba(232,200,132,.30);
+  background:radial-gradient(120% 90% at 50% 0%, rgba(96,52,220,.20), transparent 65%), rgba(9,6,30,.5);
+}
+.sec__ico{
+  width:56px;
+  height:56px;
+  color:rgba(196,172,255,.55);
+  filter:drop-shadow(0 0 12px rgba(232,200,132,.55));
+}
+
+/* ---------- جاليري الصور ---------- */
+.gal{display:flex;flex-direction:column;gap:12px}
+.gal__stage{
+  position:relative;
+  width:100%;
+  height:360px;
+  border-radius:16px;
+  overflow:hidden;
+  background:rgba(6,4,22,.72);
+  box-shadow:0 0 0 1px rgba(232,200,132,.24), 0 22px 44px -28px rgba(0,0,0,.95);
+  transition:height .5s cubic-bezier(.2,.8,.3,1);
+}
+.gal__img{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  opacity:0;
+  transform:scale(1.035);
+  transition:opacity .9s ease, transform 1.6s cubic-bezier(.2,.7,.3,1);
+  will-change:opacity, transform;
+}
+.gal__img.is-on{opacity:1;transform:scale(1)}
+.gal__cap{
+  margin:0;
+  text-align:center;
+  font-size:14.5px;
+  line-height:1.95;
+  color:#f6f2e6;
+  opacity:0;
+  transform:translateY(6px);
+  transition:opacity .6s ease, transform .6s ease;
+  text-shadow:0 0 18px rgba(232,200,132,.4);
+}
+.gal__cap.is-on{opacity:1;transform:none}
+.gal__bar{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:16px;
+  direction:ltr;
+}
+.gal__arrow{
+  width:38px;
+  height:38px;
+  border-radius:50%;
+  border:1px solid rgba(170,140,255,.42);
+  background:rgba(16,10,48,.85);
+  color:#f6f2e6;
+  font-size:20px;
+  line-height:1;
+  padding:0 0 3px;
+  cursor:pointer;
+  transition:opacity .3s ease, border-color .3s ease;
+}
+.gal__arrow:disabled{opacity:.28}
+.gal__count{
+  font-size:12.5px;
+  font-weight:700;
+  letter-spacing:.5px;
+  color:#f7e7c0;
+  min-width:44px;
+  text-align:center;
+}
+.gal__dots{display:flex;gap:7px;justify-content:center;align-items:center}
+.gal__dots i{
+  width:6px;
+  height:6px;
+  border-radius:50%;
+  background:rgba(200,180,255,.32);
+  transition:width .35s ease, background .35s ease;
+  cursor:pointer;
+}
+.gal__dots i.on{width:18px;border-radius:4px;background:#f7e7c0}
+
+/* ---------- قلوب حوالين إطار الجملة ---------- */
+.note__h{
+  position:absolute;
+  display:block;
+  pointer-events:none;
+  filter:drop-shadow(0 0 8px currentColor) drop-shadow(0 0 16px currentColor);
+  animation:noteHeartFloat 4.6s ease-in-out infinite alternate;
+}
+.note__h svg{width:100%;height:100%;display:block}
+.note__h--1{width:24px;height:24px;top:-13px;left:-9px;color:#ff2d9b;animation-delay:-.4s}
+.note__h--2{width:28px;height:28px;top:-15px;right:-11px;color:#a24bff;animation-delay:-1.6s}
+.note__h--3{width:20px;height:20px;bottom:-12px;left:-10px;color:#22e6ff;animation-delay:-2.4s}
+.note__h--4{width:26px;height:26px;bottom:-14px;right:-9px;color:#9dff3c;animation-delay:-1.1s}
+.note__h--5{width:18px;height:18px;top:44%;left:-16px;color:#ff7a1a;animation-delay:-3.1s}
+.note__h--6{width:20px;height:20px;top:52%;right:-16px;color:#4d7bff;animation-delay:-2s}
+@keyframes noteHeartFloat{
+  from{transform:translateY(-3px) scale(1)}
+  to{transform:translateY(4px) scale(1.06)}
+}
+
+/* زرار التالي تحت الإطار */
+.note__go{
+  width:auto;
+  height:auto;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:6px;
+}
+.note__go svg{width:54px;height:54px}
+.note__goLabel{
+  font-size:12.5px;
+  font-weight:800;
+  letter-spacing:.3px;
+  color:#f6f2e6;
+  text-shadow:0 1px 8px rgba(30,4,70,.8);
+}
+
+/* ================= القلوب التلاتة بشكل مصوغ ================= */
+.pick__field{
+  flex-direction:row;
+  flex-wrap:nowrap;
+  gap:4px;
+  max-width:none;
+  align-items:flex-start;
+  justify-content:center;
+}
+.pick__heart{
+  width:104px;
+  height:auto;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  padding:4px 0 0;
+}
+.pick__art{
+  position:relative;
+  display:block;
+  width:84px;
+  height:84px;
+}
+.pick__halo{
+  position:absolute;
+  inset:-22px;
+  border-radius:50%;
+  background:radial-gradient(circle, currentColor 0%, transparent 62%);
+  opacity:.34;
+  pointer-events:none;
+}
+.pick__ring{
+  position:absolute;
+  inset:-7px;
+  border-radius:50%;
+  border:1px solid rgba(255,255,255,.26);
+  box-shadow:inset 0 0 14px rgba(255,255,255,.12), 0 0 16px -5px currentColor;
+  pointer-events:none;
+}
+.pick__ring i{
+  position:absolute;
+  width:4px;
+  height:4px;
+  border-radius:50%;
+  background:rgba(255,255,255,.82);
+  box-shadow:0 0 9px currentColor;
+}
+.pick__ring i:nth-child(1){top:-2.5px;left:50%;margin-left:-2px}
+.pick__ring i:nth-child(2){bottom:-2.5px;left:50%;margin-left:-2px}
+.pick__ring i:nth-child(3){left:-2.5px;top:50%;margin-top:-2px}
+.pick__ring i:nth-child(4){right:-2.5px;top:50%;margin-top:-2px}
+.pick__heart .pick__shape{
+  position:absolute;
+  inset:5px;
+  width:calc(100% - 10px);
+  height:calc(100% - 10px);
+  filter:drop-shadow(0 9px 15px rgba(0,0,0,.62)) drop-shadow(0 0 10px currentColor);
+}
+.pick__refl{
+  position:absolute;
+  left:50%;
+  bottom:-16px;
+  width:58px;
+  height:14px;
+  margin-left:-29px;
+  border-radius:50%;
+  background:radial-gradient(ellipse at 50% 50%, currentColor 0%, transparent 70%);
+  opacity:.45;
+  pointer-events:none;
+}
+.pick__label{
+  display:block;
+  margin-top:18px;
+  font-size:10.5px;
+  font-weight:700;
+  line-height:1.35;
+  text-align:center;
+  color:#f6f2e6;
+  max-width:98px;
+  min-height:28px;
+  text-shadow:0 1px 10px rgba(8,2,26,.95);
+}
+.pick__heart.is-done .pick__label{color:rgba(241,234,255,.72)}
+.pick__heart.is-done .pick__refl{opacity:.2}
+.pick__tick{top:0;right:4px}
+
+/* الجاليري: الصورة كاملة بنسبها، من غير سواد */
+.gal__stage{
+  background:transparent;
+  box-shadow:0 0 0 1px rgba(232,200,132,.18), 0 22px 44px -30px rgba(0,0,0,.9);
+}
+.gal__img{
+  inset:auto;
+  left:0;
+  top:0;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+}
+
+/* ================= صفحة القلوب (نسخة أخيرة): ترتيب ثابت + قلب واحد منوّر ================= */
+.site.is-pick .hero{display:none}
+.site.is-pick{justify-content:center}
+.site.is-pick .pick{margin:0 auto}
+.site.is-pick #messages{margin:0}
+
+.pick{
+  position:relative;
+  inset:auto;
+  z-index:1;
+  display:none;
+  width:100%;
+  max-width:340px;
+  margin:0 auto;
+  text-align:center;
+}
+.pick.is-on{display:block}
+
+.pick__field{
+  position:relative;
+  inset:auto;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:22px;
+  width:100%;
+  max-width:none;
+  margin:0;
+  padding:0;
+}
+
+.pick__heart{
+  position:relative;
+  left:auto;
+  top:auto;
+  display:block;
+  width:auto;
+  height:auto;
+  padding:0;
+  border:0;
+  background:none;
+  animation:none;
+  opacity:.5;
+  transition:opacity .6s ease;
+  cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+}
+.pick__heart.is-lit{opacity:1}
+.pick.is-all .pick__heart{opacity:1;animation:none;filter:none}
+.pick.is-all .pick__art{transform:scale(.97);filter:none;animation:pickBob 6s ease-in-out infinite alternate}
+.pick.is-all .pick__halo{opacity:.42}
+.pick.is-all .pick__ring{border-color:rgba(255,255,255,.34);box-shadow:inset 0 0 20px rgba(255,255,255,.12),0 0 24px -6px currentColor}
+.pick.is-all .pick__ring i{opacity:1}
+.pick.is-all .pick__name{color:#062028;text-shadow:0 1px 0 rgba(255,255,255,.42),0 0 14px rgba(255,255,255,.22)}
+.pick.is-all .pick__refl{opacity:.5}
+
+.pick__art{
+  position:relative;
+  display:block;
+  width:140px;
+  height:140px;
+  transform:scale(.9);
+  filter:saturate(1) brightness(.6);
+  transition:transform .6s cubic-bezier(.2,.7,.3,1), filter .6s ease;
+  will-change:transform;
+}
+.pick__heart.is-lit .pick__art{
+  transform:scale(1.05);
+  filter:none;
+  animation:pickBob 5s ease-in-out infinite alternate;
+}
+@keyframes pickBob{
+  from{transform:scale(1.05) translateY(-3px)}
+  to{transform:scale(1.05) translateY(4px)}
+}
+
+.pick__halo{inset:-26px;opacity:.14;transition:opacity .6s ease}
+.pick__heart.is-lit .pick__halo{opacity:.5}
+
+.pick__ring{
+  inset:-9px;
+  border-color:rgba(255,255,255,.13);
+  box-shadow:inset 0 0 18px rgba(255,255,255,.05), 0 0 16px -8px currentColor;
+  transition:border-color .6s ease, box-shadow .6s ease;
+}
+.pick__ring::after{
+  content:'';
+  position:absolute;
+  inset:7px;
+  border-radius:50%;
+  border:1px dashed rgba(255,255,255,.10);
+}
+.pick__heart.is-lit .pick__ring{
+  border-color:rgba(255,255,255,.40);
+  box-shadow:inset 0 0 22px rgba(255,255,255,.14), 0 0 26px -5px currentColor;
+}
+.pick__ring i{opacity:.3;transition:opacity .6s ease}
+.pick__heart.is-done .pick__ring{border-color:rgba(255,255,255,.26)}
+.pick__heart.is-lit .pick__ring i{opacity:1}
+
+.pick__heart .pick__shape{
+  inset:0;
+  width:100%;
+  height:100%;
+  filter:drop-shadow(0 10px 18px rgba(0,0,0,.7)) drop-shadow(0 0 12px currentColor);
+}
+
+.pick__name{
+  position:absolute;
+  left:50%;
+  top:43%;
+  width:104px;
+  margin-left:-52px;
+  transform:translateY(-50%);
+  font-size:15.5px;
+  font-weight:800;
+  line-height:1.2;
+  text-align:center;
+  color:#062028;
+  text-shadow:0 1px 0 rgba(255,255,255,.42), 0 0 14px rgba(255,255,255,.22);
+  pointer-events:none;
+  z-index:2;
+}
+.pick__name.is-long{font-size:12px;width:84px;margin-left:-42px;line-height:1.25}
+.pick__heart:not(.is-lit) .pick__name{
+  color:rgba(240,235,255,.74);
+  text-shadow:0 1px 8px rgba(6,1,20,.9);
+}
+
+.pick__refl{
+  bottom:-20px;
+  width:72px;
+  height:15px;
+  margin-left:-36px;
+  opacity:.18;
+  transition:opacity .6s ease;
+}
+.pick__heart.is-lit .pick__refl{opacity:.55}
+
+.pick__tick{
+  position:absolute;
+  left:50%;
+  right:auto;
+  top:64%;
+  bottom:auto;
+  z-index:3;
+  width:20px;
+  height:18px;
+  margin-left:-10px;
+  border:0;
+  border-radius:0;
+  background:none;
+  color:rgba(255,255,255,.85);
+  font-size:13px;
+  line-height:18px;
+  font-weight:800;
+  text-align:center;
+  text-shadow:0 1px 6px rgba(4,0,16,.85);
+  display:none;
+}
+.pick__heart.is-done .pick__tick{display:block}
+
+.pick__hint{
+  position:static;
+  inset:auto;
+  margin:34px 0 0;
+  font-size:12.5px;
+  font-weight:700;
+  color:rgba(245,239,224,.60);
+  letter-spacing:.2px;
+}
+.pick.is-all .pick__heart .pick__name{
+  color:#062028;
+  text-shadow:0 1px 0 rgba(255,255,255,.42), 0 0 14px rgba(255,255,255,.22);
+}
+/* ================= القلوب: جوهرة مقطوعة بحزام معدني ================= */
+.pick__ico{
+  position:absolute;
+  left:50%;
+  top:47%;
+  width:23px;
+  height:23px;
+  margin-left:-11.5px;
+  transform:translateY(-50%);
+  z-index:2;
+  color:rgba(255,255,255,.95);
+  filter:drop-shadow(0 1px 3px rgba(3,0,14,.92));
+  pointer-events:none;
+}
+.pick__ico svg{display:block;width:100%;height:100%}
+.pick__heart:not(.is-lit) .pick__ico{color:rgba(255,255,255,.55)}
+.pick__heart .pick__shape{
+  filter:drop-shadow(0 10px 16px rgba(0,0,0,.62)) drop-shadow(0 0 10px currentColor);
+}
+/* ضبط الإضاءة: هالة أقرب للقلب، وضوء أقل تشتتاً */
+.pick__heart::before{display:none}
+.pick__halo{
+  inset:-16px;
+  background:radial-gradient(circle, currentColor 0%, rgba(0,0,0,0) 58%);
+  opacity:.16;
+}
+.pick__heart.is-lit .pick__halo{opacity:.34}
+.pick__heart{opacity:.58}
+.pick__art{filter:saturate(.98) brightness(.78)}
+.pick__heart .pick__shape{filter:drop-shadow(0 8px 14px rgba(0,0,0,.55))}
+.pick__heart.is-lit .pick__shape{filter:drop-shadow(0 8px 14px rgba(0,0,0,.55)) drop-shadow(0 0 7px currentColor)}
+.pick__ico{width:25px;height:25px;margin-left:-12.5px}
+/* ================= التقليب في الصور: واضح من أول نظرة ================= */
+.gal__bar{gap:18px}
+.gal__arrow{
+  width:54px;
+  height:54px;
+  border:1.4px solid transparent;
+  border-radius:50%;
+  background:
+    linear-gradient(rgba(20,12,48,.94), rgba(11,6,32,.94)) padding-box,
+    linear-gradient(140deg,#ffffff,#9aa0c4 28%,#ffffff 52%,#7f86ad 78%,#f6f2e6) border-box;
+  color:#ffffff;
+  font-size:27px;
+  font-weight:400;
+  line-height:1;
+  padding:0 0 4px;
+  cursor:pointer;
+  box-shadow:0 0 0 1px rgba(2,9,15,.55), 0 12px 26px -14px rgba(0,0,0,.95),
+             0 0 22px -8px rgba(247,231,192,.9);
+  transition:transform .18s ease, opacity .3s ease, box-shadow .3s ease;
+}
+.gal__arrow:active{transform:scale(.93)}
+.gal__arrow:disabled{opacity:.3;box-shadow:0 0 0 1px rgba(2,9,15,.4)}
+.gal__count{
+  font-size:21px;
+  font-weight:800;
+  letter-spacing:.5px;
+  color:#ffffff;
+  min-width:86px;
+  text-align:center;
+  font-variant-numeric:tabular-nums;
+  text-shadow:0 0 18px rgba(165,125,255,.85), 0 1px 8px rgba(6,1,22,.9);
+}
+.gal__dots{gap:10px;margin-top:2px}
+.gal__dots i{
+  width:9px;
+  height:9px;
+  border-radius:50%;
+  background:rgba(212,198,255,.4);
+  box-shadow:0 0 9px -2px rgba(247,231,192,.7);
+  transition:width .35s ease, background .35s ease;
+  cursor:pointer;
+}
+.gal__dots i.on{
+  width:26px;
+  border-radius:5px;
+  background:linear-gradient(90deg,#a86bff,#5b8cff);
+  box-shadow:0 0 14px rgba(232,200,132,.9);
+}
+.gal__rail{
+  height:2px;
+  width:100%;
+  border-radius:2px;
+  background:rgba(200,240,232,.22);
+  overflow:hidden;
+  margin-top:2px;
+}
+.gal__rail span{
+  display:block;
+  height:100%;
+  width:0;
+  border-radius:2px;
+  background:linear-gradient(90deg,#d8b877,#f7e7c0);
+  box-shadow:0 0 10px rgba(247,231,192,.9);
+  transition:width .45s cubic-bezier(.2,.7,.3,1);
+}
+/* ================= نجوم باينة وبتتحرك + شهب ================= */
+.bg__stars{z-index:6}
+.bg__stars i{
+  background:radial-gradient(circle,#ffffff 0%,#ffffff 36%,rgba(200,188,255,.9) 60%,rgba(150,130,255,0) 78%);
+  box-shadow:0 0 8px 2px rgba(230,222,255,.9), 0 0 20px 6px rgba(150,128,255,.55);
+  opacity:.72;
+}
+.bg__stars i.big{
+  box-shadow:0 0 13px 3px rgba(244,240,255,.95), 0 0 30px 10px rgba(165,145,255,.6);
+}
+@keyframes starTwinkle{
+  0%{opacity:.28}
+  55%{opacity:1}
+  100%{opacity:.42}
+}
+@keyframes starDrift{
+  from{transform:translate3d(0,0,0)}
+  to{transform:translate3d(-130px,-78px,0)}
+}
+.bg__stars i.shoot{
+  width:130px;
+  height:2.4px;
+  border-radius:2px;
+  background:linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(214,200,255,.55) 45%, #ffffff 100%);
+  box-shadow:0 0 10px 2px rgba(196,176,255,.8), 0 0 26px 6px rgba(140,110,255,.5);
+  opacity:0;
+  transform-origin:100% 50%;
+  animation-name:starShoot;
+  animation-timing-function:ease-in;
+  animation-iteration-count:infinite;
+  animation-fill-mode:both;
+  will-change:transform,opacity;
+}
+@keyframes starShoot{
+  0%{opacity:0;transform:translate3d(60px,-40px,0) rotate(30deg) scaleX(.35)}
+  3%{opacity:1}
+  13%{opacity:1;transform:translate3d(-150px,120px,0) rotate(30deg) scaleX(1)}
+  22%{opacity:0;transform:translate3d(-230px,182px,0) rotate(30deg) scaleX(.6)}
+  100%{opacity:0;transform:translate3d(-230px,182px,0) rotate(30deg) scaleX(.6)}
+}
+
+/* ================= حركة القلوب ================= */
+.pick__art{animation:pickIdle 6.4s ease-in-out infinite alternate}
+@keyframes pickIdle{
+  from{transform:scale(.9) translateY(-3px)}
+  to{transform:scale(.9) translateY(5px)}
+}
+.pick__heart.is-lit .pick__art{animation:pickBob 4.4s ease-in-out infinite alternate}
+.pick__heart.is-settle .pick__art{animation:pickSettle .9s cubic-bezier(.2,.8,.3,1) both}
+@keyframes pickSettle{
+  0%{transform:scale(.68);opacity:.25}
+  55%{transform:scale(1.14);opacity:1}
+  100%{transform:scale(1.05);opacity:1}
+}
+@keyframes pickBob{
+  from{transform:scale(1.05) translateY(-6px)}
+  to{transform:scale(1.09) translateY(6px)}
+}
+.pick__heart.is-win{animation:pickWin .72s cubic-bezier(.2,.8,.3,1) both}
+@keyframes pickWin{
+  0%{transform:scale(1) rotate(0deg)}
+  14%{transform:scale(1.12) rotate(-7deg)}
+  30%{transform:scale(1.16) rotate(7deg)}
+  46%{transform:scale(1.1) rotate(-5deg)}
+  62%{transform:scale(1.24) rotate(3deg)}
+  82%{transform:scale(1.14) rotate(-1deg)}
+  100%{transform:scale(1.16) rotate(0deg)}
+}
+.hero__heart{animation:heroPulse 4.2s ease-in-out infinite}
+@keyframes heroPulse{
+  0%,100%{transform:scale(1)}
+  45%{transform:scale(1.075)}
+}
+.next__heart{animation:nextPulse 3.2s ease-in-out infinite}
+@keyframes nextPulse{
+  0%,100%{transform:scale(1)}
+  50%{transform:scale(1.09)}
+}
+
+/* ================= أربع قلوب (صور / فيديو / ريكوردات / رسالة) ================= */
+.pick__field{gap:14px}
+.pick__art{width:126px;height:126px}
+.pick__heart.is-lit .pick__art{transform:scale(1.06)}
+.pick__ico{width:23px;height:23px;margin-left:-11.5px}
+
+/* ================= قسم الفيديو ================= */
+.vid{display:flex;flex-direction:column;align-items:center;gap:14px;width:100%}
+.vid__frame{
+  position:relative;
+  width:min(100%,248px);
+  padding:2px;
+  border-radius:20px;
+  background:linear-gradient(150deg, rgba(182,92,255,.95), rgba(49,214,194,.92) 38%, rgba(255,60,160,.58) 68%, rgba(232,200,132,.95));
+  box-shadow:
+    0 0 0 1px rgba(255,255,255,.10),
+    0 0 28px -6px rgba(130,70,255,.85),
+    0 22px 48px -30px rgba(0,0,0,.95);
+}
+.vid__inner{
+  position:relative;
+  border-radius:18px;
+  overflow:hidden;
+  background:#04010c;
+  aspect-ratio:9 / 16;
+}
+.vid__el{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  background:#04010c;
+}
+.vid__play{
+  position:absolute;
+  left:50%;
+  top:50%;
+  transform:translate(-50%,-50%);
+  width:64px;
+  height:64px;
+  padding:0;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  color:#f6f2e6;
+  border:1.4px solid rgba(255,255,255,.55);
+  background:radial-gradient(circle at 34% 28%, rgba(186,126,255,.9), rgba(60,20,140,.84) 58%, rgba(8,3,26,.92));
+  box-shadow:0 0 0 1px rgba(255,255,255,.14), 0 0 26px -2px rgba(150,90,255,.95), 0 10px 24px -10px rgba(0,0,0,.9);
+  cursor:pointer;
+  transition:opacity .34s ease, transform .34s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.vid__play svg{width:26px;height:26px;margin-left:3px;filter:drop-shadow(0 0 8px rgba(255,255,255,.65))}
+.vid__play.is-off{opacity:0;transform:translate(-50%,-50%) scale(.78);pointer-events:none}
+.vid__list{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center}
+.vid__chip{
+  position:relative;
+  width:auto;
+  height:56px;
+  padding:0;
+  border-radius:12px;
+  overflow:hidden;
+  border:1.3px solid rgba(200,240,232,.32);
+  background:#041219;
+  opacity:.55;
+  cursor:pointer;
+  transition:opacity .3s ease, border-color .3s ease, transform .3s ease, box-shadow .3s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.vid__chip img{display:block;height:100%;width:auto;max-width:84px;object-fit:contain;background:#041219}
+.vid__chip.is-on{
+  opacity:1;
+  border-color:rgba(247,231,192,.95);
+  transform:translateY(-2px);
+  box-shadow:0 0 0 1px rgba(255,255,255,.18), 0 0 18px -2px rgba(160,110,255,.95);
+}
+.vid__num{
+  position:absolute;
+  right:4px;
+  bottom:3px;
+  font-size:11px;
+  font-weight:800;
+  color:#fff;
+  text-shadow:0 1px 6px rgba(0,0,0,.95);
+}
+
+/* القلب الكبير بيصغر لما قسم يفتح، عشان المحتوى يبان من غير سكرول */
+.site.is-card .hero__heartWrap{width:76px}
+
+/* القلوب المطفيّة تفضل باينة مش مدفونة */
+.pick__heart{opacity:.56}
+.pick__heart.is-lit{opacity:1}
+.pick__art{filter:saturate(1) brightness(.68)}
+
+/* ================= نجوم جوه كل قلب ================= */
+.pick__stars{position:absolute;inset:0;pointer-events:none}
+.pick__stars i{
+  position:absolute;
+  display:block;
+  width:12px;
+  height:12px;
+  margin:-6px 0 0 -6px;
+  transform:scale(.82);
+  opacity:.8;
+  transition:opacity .35s ease, transform .35s ease;
+}
+.pick__stars i svg{display:block;width:100%;height:100%;overflow:visible}
+.pick__stars i svg path{
+  fill:rgba(255,255,255,.10);
+  stroke:rgba(255,255,255,.82);
+  stroke-width:.6;
+  stroke-linejoin:round;
+  transition:fill .3s ease, stroke .3s ease;
+}
+.pick__stars i.is-on{opacity:1;transform:scale(1.14)}
+.pick__stars i.is-on svg path{
+  fill:#fffdf0;
+  stroke:#fff;
+  stroke-width:.35;
+  filter:drop-shadow(0 0 3px rgba(255,246,200,.95)) drop-shadow(0 0 7px rgba(255,220,140,.55));
+}
+.pick__stars i.is-pop{animation:starPop .52s cubic-bezier(.2,.9,.3,1) both}
+@keyframes starPop{
+  0%{transform:scale(.35);opacity:.4}
+  42%{transform:scale(1.7);opacity:1}
+  100%{transform:scale(1.14);opacity:1}
+}
+.pick__count{
+  position:absolute;
+  left:50%;
+  bottom:24%;
+  transform:translateX(-50%);
+  display:flex;
+  align-items:baseline;
+  gap:1px;
+  font-size:10.5px;
+  font-weight:800;
+  line-height:1;
+  color:#fff;
+  opacity:.62;
+  text-shadow:0 0 8px rgba(0,0,0,.95);
+  pointer-events:none;
+  direction:ltr;
+  transition:opacity .4s ease;
+}
+.pick__count b{font-size:11.5px}
+.pick__count i{font-style:normal;opacity:.5}
+.pick__count em{font-style:normal;opacity:.72}
+.pick__heart.is-lit .pick__count{opacity:.95}
+.pick__heart.is-full .pick__count{opacity:1}
+
+/* دوسة على القلب = نبضة صغيرة */
+.pick__heart.is-tap{animation:pickTap .36s ease-out}
+@keyframes pickTap{
+  0%{transform:scale(1)}
+  40%{transform:scale(.94)}
+  100%{transform:scale(1)}
+}
+
+/* لما النجوم تكتمل: القلب بيزهر */
+.pick__heart.is-bloom .pick__art{animation:heartBloom .85s cubic-bezier(.2,.85,.3,1) both}
+@keyframes heartBloom{
+  0%{transform:scale(1)}
+  32%{transform:scale(1.16)}
+  60%{transform:scale(.99)}
+  100%{transform:scale(1.05)}
+}
+.pick__heart.is-bloom::after{
+  content:'';
+  position:absolute;
+  left:50%;
+  top:50%;
+  width:150px;
+  height:150px;
+  margin:-75px 0 0 -75px;
+  border-radius:50%;
+  background:radial-gradient(circle, rgba(255,255,255,.85) 0%, rgba(220,190,255,.35) 34%, rgba(247,231,192,0) 68%);
+  animation:bloomFlash .85s ease-out both;
+  pointer-events:none;
+}
+@keyframes bloomFlash{
+  0%{opacity:0;transform:scale(.3)}
+  35%{opacity:1;transform:scale(.9)}
+  100%{opacity:0;transform:scale(1.25)}
+}
+
+/* ================= قسم الريكوردات ================= */
+.rec{display:flex;flex-direction:column;gap:14px;width:100%}
+.rec__frame{
+  position:relative;
+  width:100%;
+  padding:16px 16px 14px;
+  border-radius:20px;
+  background:
+    radial-gradient(120% 90% at 50% 0%, rgba(120,60,255,.30), transparent 62%),
+    linear-gradient(160deg, rgba(52,20,110,.55), rgba(10,5,32,.88));
+  box-shadow:
+    inset 0 0 0 1px rgba(190,160,255,.24),
+    0 0 0 1px rgba(255,255,255,.05),
+    0 0 34px -12px rgba(140,80,255,.95),
+    0 18px 40px -30px rgba(0,0,0,.95);
+  display:flex;
+  flex-direction:column;
+  gap:13px;
+}
+.rec__top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.rec__btn{
+  position:relative;
+  width:54px;
+  height:54px;
+  padding:0;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  color:#fff;
+  border:1.3px solid rgba(255,255,255,.55);
+  background:radial-gradient(circle at 34% 28%, rgba(186,126,255,.95), rgba(64,22,150,.9) 58%, rgba(10,4,30,.95));
+  box-shadow:0 0 0 1px rgba(255,255,255,.14), 0 0 24px -2px rgba(150,90,255,.95), 0 10px 22px -12px rgba(0,0,0,.9);
+  cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+  transition:transform .2s ease;
+}
+.rec__btn:active{transform:scale(.94)}
+.rec__ring{
+  position:absolute;
+  inset:-7px;
+  border-radius:50%;
+  border:1px solid rgba(232,200,132,.35);
+  pointer-events:none;
+}
+.rec__frame.is-playing .rec__ring{
+  border-color:rgba(230,215,255,.7);
+  box-shadow:0 0 18px -2px rgba(170,120,255,.9);
+  animation:recRing 2.2s ease-in-out infinite;
+}
+@keyframes recRing{
+  0%,100%{transform:scale(1);opacity:.75}
+  50%{transform:scale(1.12);opacity:.25}
+}
+.rec__ico{width:22px;height:22px;display:block}
+.rec__ico--pause{display:none}
+.rec__frame.is-playing .rec__ico--play{display:none}
+.rec__frame.is-playing .rec__ico--pause{display:block}
+.rec__meta{display:flex;flex-direction:column;align-items:flex-end;gap:3px}
+.rec__num{
+  font-size:11px;
+  font-weight:700;
+  color:#f7e7c0;
+  opacity:.7;
+  letter-spacing:.3px;
+}
+.rec__num b{font-weight:800;color:#f6f2e6;opacity:1}
+.rec__time{font-size:14px;font-weight:700;letter-spacing:.6px;color:#f6f2e6;direction:ltr}
+.rec__time b{font-weight:800;color:#fff}
+.rec__time i{font-style:normal;opacity:.45;margin:0 3px}
+.rec__wavewrap{position:relative;height:62px}
+.rec__wave,.rec__fill{
+  position:absolute;
+  inset:0;
+  display:flex;
+  align-items:center;
+  gap:2px;
+  direction:ltr;
+}
+.rec__wave{cursor:pointer;touch-action:none}
+.rec__wave i{flex:1 1 0;min-width:1px;border-radius:2px;background:rgba(198,180,255,.26)}
+.rec__fill{pointer-events:none;clip-path:inset(0 100% 0 0)}
+.rec__fill i{
+  flex:1 1 0;
+  min-width:1px;
+  border-radius:2px;
+  background:linear-gradient(180deg, #ffffff, #b48bff 45%, #5b7dff);
+  box-shadow:0 0 6px rgba(170,120,255,.85);
+}
+.rec__line{height:2px;border-radius:2px;background:rgba(200,240,232,.20);overflow:hidden}
+.rec__line span{
+  display:block;
+  height:100%;
+  width:0;
+  border-radius:2px;
+  background:linear-gradient(90deg,#d8b877,#f6f2e6);
+  box-shadow:0 0 10px rgba(170,130,255,.95);
+  transition:width .18s linear;
+}
+.rec__list{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:stretch}
+.rec__chip{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:5px;
+  padding:7px 8px;
+  border-radius:13px;
+  border:1.3px solid rgba(200,240,232,.28);
+  background:rgba(12,6,34,.7);
+  color:#f6f2e6;
+  opacity:.55;
+  cursor:pointer;
+  transition:opacity .3s ease, border-color .3s ease, transform .3s ease, box-shadow .3s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.rec__chip.is-on{
+  opacity:1;
+  border-color:rgba(247,231,192,.95);
+  transform:translateY(-2px);
+  box-shadow:0 0 0 1px rgba(255,255,255,.16), 0 0 18px -4px rgba(160,110,255,.95);
+}
+.rec__mini{display:flex;align-items:center;gap:1.5px;height:18px;direction:ltr}
+.rec__mini i{width:2px;border-radius:1px;background:linear-gradient(180deg,#f7e7c0,#d8b877)}
+.rec__chipmeta{display:flex;align-items:center;gap:4px;line-height:1}
+.rec__chipnum{font-size:11.5px;font-weight:800}
+.rec__chipdur{font-size:10px;opacity:.7;direction:ltr}
+
+/* ================= خريطة النجوم جوه كل قسم ================= */
+.smap{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  width:100%;
+  padding:2px 0 4px;
+}
+.smap__stage{
+  position:relative;
+  width:min(100%,186px);
+  aspect-ratio:1 / 1;
+}
+.smap__lines{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  overflow:visible;
+  opacity:.85;
+  transition:opacity .6s ease;
+}
+.smap.is-done .smap__lines{opacity:1}
+.smap__s{
+  position:absolute;
+  width:36px;
+  height:36px;
+  margin:-18px 0 0 -18px;
+  padding:0;
+  border:0;
+  background:none;
+  display:grid;
+  place-items:center;
+  cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+}
+.smap__s svg{display:block;width:13px;height:13px;overflow:visible;transition:width .3s ease,height .3s ease}
+.smap__s svg path{
+  fill:rgba(255,255,255,.10);
+  stroke:rgba(255,255,255,.72);
+  stroke-width:.7;
+  stroke-linejoin:round;
+  transition:fill .35s ease, stroke .35s ease;
+}
+.smap__s.is-on svg{width:17px;height:17px}
+.smap__s.is-on svg path{
+  fill:#fffdf2;
+  stroke:#fff;
+  stroke-width:.45;
+  filter:drop-shadow(0 0 4px rgba(255,246,205,.98)) drop-shadow(0 0 11px rgba(255,212,130,.7));
+}
+.smap__s.is-pop{animation:smapPop .55s cubic-bezier(.2,.9,.3,1) both}
+@keyframes smapPop{
+  0%{transform:scale(.4)}
+  45%{transform:scale(1.45)}
+  100%{transform:scale(1)}
+}
+.smap.is-done .smap__stage::after{
+  content:'';
+  position:absolute;
+  inset:-6%;
+  border-radius:50%;
+  background:radial-gradient(circle, rgba(255,246,210,.22) 0%, rgba(190,150,255,.14) 42%, rgba(140,100,255,0) 70%);
+  animation:smapDone 1.1s ease-out both;
+  pointer-events:none;
+}
+@keyframes smapDone{
+  0%{opacity:0;transform:scale(.7)}
+  40%{opacity:1}
+  100%{opacity:.55;transform:scale(1)}
+}
+
+/* ================= نجمة القسم أكبر وأوضح ================= */
+.smap__stage{width:min(100%,238px)}
+.smap__s{width:44px;height:44px;margin:-22px 0 0 -22px}
+.smap__s svg{width:15px;height:15px}
+.smap__s.is-on svg{width:19px;height:19px}
+.smap__s svg path{stroke:rgba(255,255,255,.85);stroke-width:.65}
+.smap__lines polygon{stroke-opacity:1}
+
+/* ================= غلاف كل ريكورد ================= */
+.rec__top{display:flex;align-items:center;gap:12px}
+.rec__cover{
+  position:relative;
+  flex:0 0 auto;
+  width:100%;
+  height:244px;
+  border-radius:16px;
+  overflow:hidden;
+  background:#041219;
+  box-shadow:0 0 0 1px rgba(206,182,255,.42), 0 0 22px -8px rgba(232,200,132,.9), 0 12px 26px -16px rgba(0,0,0,.95);
+}
+.rec__coverblur{
+  position:absolute;
+  inset:-24px;
+  background-size:cover;
+  background-position:center;
+  filter:blur(20px) saturate(1.3) brightness(.85);
+  opacity:.9;
+}
+.rec__cover img{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  border-radius:13px;
+  box-shadow:0 0 0 1px rgba(226,208,255,.30), 0 10px 26px -14px rgba(0,0,0,.95);
+}
+.rec__cover::after{
+  content:'';
+  position:absolute;
+  inset:0;
+  border-radius:13px;
+  background:linear-gradient(180deg, rgba(96,40,190,.20), rgba(12,4,34,.34));
+  box-shadow:inset 0 0 30px -6px rgba(8,2,24,.85);
+  pointer-events:none;
+}
+.rec__meta{flex:1 1 auto;margin-right:0;align-items:flex-end}
+.rec__chipcov{
+  display:block;
+  width:auto;
+  height:42px;
+  flex:0 0 auto;
+  border-radius:7px;
+  overflow:hidden;
+  background:#041219;
+  box-shadow:0 0 0 1px rgba(232,200,132,.3);
+}
+.rec__chipcov img{display:block;height:100%;width:auto;max-width:58px;object-fit:contain;background:#041219}
+
+/* الصور بتتقلّب بالنجوم — الأسهم اتشالت */
+#galBox .gal__arrow{display:none}
+
+/* ================= الخلفية النسخة الخفيفة: كانفس واحد + حركة على transform/opacity بس ================= */
+.bg__bloom,.bg__aurora,.bg__arcsSpin,.bg__rings,.bg__streak,.bg__floorGrid,.bg__bokeh i{animation:none!important}
+.bg__bokeh i{will-change:auto}
+.bg__field{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  pointer-events:none;
+  opacity:.96;
+}
+.bg__twinkles{
+  position:absolute;
+  inset:0;
+  overflow:hidden;
+  pointer-events:none;
+  contain:paint;
+}
+.bg__twinkles i{
+  position:absolute;
+  border-radius:50%;
+  background:radial-gradient(circle,#ffffff 0%,rgba(255,255,255,.92) 38%,rgba(206,222,255,.42) 70%,transparent 84%);
+  opacity:.5;
+  animation:twinkleV2 5s ease-in-out infinite alternate;
+  will-change:opacity;
+}
+@keyframes twinkleV2{from{opacity:.26}to{opacity:1}}
+.bg__shooters{
+  position:absolute;
+  inset:0;
+  overflow:hidden;
+  pointer-events:none;
+  contain:paint;
+}
+.bg__shooters .shoot{
+  position:absolute;
+  width:130px;
+  height:2px;
+  border-radius:2px;
+  background:linear-gradient(90deg,rgba(255,255,255,0) 0%,rgba(214,226,255,.62) 55%,#ffffff 100%);
+  opacity:0;
+  transform-origin:100% 50%;
+  animation:shootV2 13s ease-in infinite both;
+  will-change:transform,opacity;
+}
+.bg__shooters .shoot--a{left:18%;top:6%}
+.bg__shooters .shoot--b{left:58%;top:15%;animation-duration:19s;animation-delay:7s}
+@keyframes shootV2{
+  0%{opacity:0;transform:translate3d(60px,-40px,0) rotate(28deg) scaleX(.4)}
+  3%{opacity:1}
+  12%{opacity:1;transform:translate3d(-140px,110px,0) rotate(28deg) scaleX(1)}
+  20%{opacity:0;transform:translate3d(-220px,170px,0) rotate(28deg) scaleX(.6)}
+  100%{opacity:0;transform:translate3d(-220px,170px,0) rotate(28deg) scaleX(.6)}
+}
+
+/* ==================================================================
+   لوحة الألوان الجديدة: «حبر وذهبي» — سماء ليلية عميقة بلمعة جوهرة
+   ================================================================== */
+:root{
+  --c0:#02090f;
+  --c1:#06171f;
+  --c2:#0a2a33;
+  --teal:#31d6c2;
+  --sap:#2f6ad0;
+  --gold:#e8c884;
+  --gold2:#f7e7c0;
+  --text:#f5efe0;
+  --dim:rgba(245,239,224,.62);
+  --line:rgba(232,200,132,.24);
+}
+html,body{background:#02090f}
+.bg{
+  background:
+    radial-gradient(85% 55% at 12% 2%, rgba(49,214,194,.20) 0%, transparent 62%),
+    radial-gradient(70% 50% at 92% 10%, rgba(47,106,208,.26) 0%, transparent 60%),
+    radial-gradient(95% 62% at 70% 98%, rgba(232,200,132,.16) 0%, transparent 64%),
+    radial-gradient(120% 80% at 50% 40%, #0a2831 0%, #051520 48%, #01060b 100%);
+}
+.bg__bloom{opacity:.16}
+.bg__aurora{
+  background:
+    radial-gradient(44% 36% at 22% 26%, rgba(49,214,194,.34) 0%, rgba(49,214,194,.10) 40%, transparent 74%),
+    radial-gradient(40% 32% at 84% 20%, rgba(47,106,208,.34) 0%, rgba(47,106,208,.10) 42%, transparent 76%),
+    radial-gradient(46% 36% at 58% 82%, rgba(232,200,132,.18) 0%, rgba(232,200,132,.06) 42%, transparent 76%);
+}
+.bg__floorGrid{
+  background-image:
+    linear-gradient(rgba(125,232,214,.75) 0 1.3px, transparent 1.3px),
+    linear-gradient(90deg, rgba(125,232,214,.55) 0 1.3px, transparent 1.3px),
+    linear-gradient(rgba(232,200,132,.40) 0 1.3px, transparent 1.3px),
+    linear-gradient(90deg, rgba(232,200,132,.28) 0 1.3px, transparent 1.3px);
+}
+.bg__horizon{
+  background:linear-gradient(90deg, transparent 0%, rgba(49,214,194,.85) 16%, rgba(232,200,132,.95) 50%, rgba(47,106,208,.85) 82%, transparent 100%);
+}
+.bg__horizon::after{
+  background:radial-gradient(50% 50% at 50% 50%, rgba(232,200,132,.38), rgba(49,214,194,.14) 48%, transparent 76%);
+}
+.tally{
+  color:rgba(245,239,224,.82);
+  background:linear-gradient(to bottom, rgba(2,9,15,.95), rgba(2,9,15,.6) 58%, rgba(2,9,15,0));
+}
+.msg{
+  background:linear-gradient(160deg, rgba(7,26,34,.97), rgba(3,12,18,.96));
+  border-color:var(--line);
+  border-top-color:rgba(255,255,255,.10);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.05), 0 22px 50px -28px #000;
+}
+.sec__title{color:var(--text);text-shadow:0 0 18px rgba(232,200,132,.35)}
+.sec__blank{
+  border-color:rgba(232,200,132,.28);
+  background:radial-gradient(120% 90% at 50% 0%, rgba(49,214,194,.14), transparent 65%), rgba(3,12,18,.55);
+}
+.gal__stage{
+  background:rgba(3,12,18,.75);
+  box-shadow:0 0 0 1px var(--line), 0 22px 44px -30px #000;
+}
+.gal__arrow{
+  background:
+    linear-gradient(rgba(6,22,30,.95), rgba(3,12,18,.95)) padding-box,
+    linear-gradient(140deg,#f7e7c0,#31d6c2 30%,#ffffff 52%,#2f6ad0 78%,#e8c884) border-box;
+}
+.vid__frame{
+  background:linear-gradient(150deg, rgba(232,200,132,.95), rgba(49,214,194,.9) 38%, rgba(47,106,208,.5) 68%, rgba(232,200,132,.9));
+}
+.rec__frame{
+  background:
+    radial-gradient(120% 90% at 50% 0%, rgba(49,214,194,.20), transparent 62%),
+    linear-gradient(160deg, rgba(9,34,42,.6), rgba(3,12,18,.9));
+  box-shadow:inset 0 0 0 1px var(--line), 0 0 34px -12px rgba(232,200,132,.45), 0 18px 40px -30px #000;
+}
+.rec__btn,.vid__play{
+  background:radial-gradient(circle at 34% 28%, rgba(247,231,192,.95), rgba(20,96,90,.9) 58%, rgba(3,14,18,.95));
+  box-shadow:0 0 0 1px rgba(255,255,255,.16), 0 0 26px -2px rgba(49,214,194,.85), 0 10px 24px -10px #000;
+}
+.next__heart{
+  filter:drop-shadow(0 10px 24px rgba(232,200,132,.42)) drop-shadow(0 0 18px rgba(49,214,194,.32));
+}
+.rec__num,.rec__chipdur,.gal__count{color:rgba(247,231,192,.8)}
+.car__viewport{background:#04121a;box-shadow:inset 0 0 0 1px var(--line), 0 18px 36px -26px #000}
+.note{background:linear-gradient(160deg, rgba(7,26,34,.96), rgba(3,12,18,.96));border-color:var(--line)}
+.pick__name{color:#0a1a1f}
+.pick.is-all .pick__name{color:#0a1a1f}
+
+/* ---------- لوحة بديلة (ب) : بنفسجي ملكي ونحاسي ---------- */
+body.pal-b{
+  --teal:#4fc3a1;
+  --gold:#e0a07a;
+  --gold2:#f3d3bd;
+  --text:#f7ece6;
+  --dim:rgba(247,236,230,.62);
+  --line:rgba(224,160,122,.26);
+}
+body.pal-b .bg{
+  background:
+    radial-gradient(85% 55% at 12% 2%, rgba(224,160,122,.16) 0%, transparent 62%),
+    radial-gradient(70% 50% at 92% 10%, rgba(150,60,120,.26) 0%, transparent 60%),
+    radial-gradient(95% 62% at 70% 98%, rgba(79,195,161,.14) 0%, transparent 64%),
+    radial-gradient(120% 80% at 50% 40%, #2a1030 0%, #180a1c 48%, #0b040d 100%);
+}
+body.pal-b .bg__aurora{
+  background:
+    radial-gradient(44% 36% at 22% 26%, rgba(196,84,150,.34) 0%, rgba(196,84,150,.10) 40%, transparent 74%),
+    radial-gradient(40% 32% at 84% 20%, rgba(224,160,122,.28) 0%, rgba(224,160,122,.10) 42%, transparent 76%),
+    radial-gradient(46% 36% at 58% 82%, rgba(79,195,161,.18) 0%, rgba(79,195,161,.06) 42%, transparent 76%);
+}
+body.pal-b .bg__floorGrid{
+  background-image:
+    linear-gradient(rgba(243,211,189,.65) 0 1.3px, transparent 1.3px),
+    linear-gradient(90deg, rgba(224,160,122,.45) 0 1.3px, transparent 1.3px),
+    linear-gradient(rgba(79,195,161,.35) 0 1.3px, transparent 1.3px),
+    linear-gradient(90deg, rgba(196,84,150,.28) 0 1.3px, transparent 1.3px);
+}
+body.pal-b .bg__horizon{
+  background:linear-gradient(90deg, transparent 0%, rgba(224,160,122,.9) 16%, rgba(243,211,189,.95) 50%, rgba(196,84,150,.85) 82%, transparent 100%);
+}
+body.pal-b .msg{background:linear-gradient(160deg, rgba(38,14,34,.97), rgba(14,6,16,.96))}
+body.pal-b .tally{background:linear-gradient(to bottom, rgba(2,9,15,.95), rgba(2,9,15,.6) 58%, rgba(2,9,15,0))}
+body.pal-b .rec__frame{
+  background:
+    radial-gradient(120% 90% at 50% 0%, rgba(196,84,150,.22), transparent 62%),
+    linear-gradient(160deg, rgba(40,16,36,.65), rgba(12,5,14,.92));
+}
+body.pal-b .vid__frame{
+  background:linear-gradient(150deg, rgba(243,211,189,.95), rgba(196,84,150,.85) 38%, rgba(224,160,122,.5) 68%, rgba(79,195,161,.85));
+}
+body.pal-b .rec__btn,body.pal-b .vid__play{
+  background:radial-gradient(circle at 34% 28%, rgba(247,225,210,.95), rgba(120,40,80,.9) 58%, rgba(14,4,16,.95));
+  box-shadow:0 0 0 1px rgba(255,255,255,.16), 0 0 26px -2px rgba(224,160,122,.85), 0 10px 24px -10px #000;
+}
+
+/* ==================================================================
+   نجمة القسم: لحظة الاكتمال تبقى حدث حقيقي
+   ================================================================== */
+.smap__shine{
+  opacity:0;
+  stroke-dasharray:36 520;
+  stroke-dashoffset:0;
+  filter:drop-shadow(0 0 4px rgba(255,246,214,.95));
+}
+.smap.is-done .smap__shine{animation:smapShine 1.7s cubic-bezier(.3,.7,.3,1) .08s both}
+@keyframes smapShine{
+  0%{opacity:0;stroke-dashoffset:556}
+  14%{opacity:1}
+  72%{opacity:.95}
+  100%{opacity:0;stroke-dashoffset:-140}
+}
+.smap.is-done .smap__stage::before{
+  content:'';
+  position:absolute;
+  inset:-26%;
+  border-radius:50%;
+  background:conic-gradient(from 0deg,
+    rgba(255,246,214,.42) 0deg 1.6deg, transparent 1.6deg 26deg,
+    rgba(255,246,214,.30) 26deg 27.4deg, transparent 27.4deg 52deg,
+    rgba(255,246,214,.36) 52deg 53.4deg, transparent 53.4deg 78deg,
+    rgba(255,246,214,.26) 78deg 79.4deg, transparent 79.4deg 104deg,
+    rgba(255,246,214,.40) 104deg 105.6deg, transparent 105.6deg 130deg,
+    rgba(255,246,214,.28) 130deg 131.4deg, transparent 131.4deg 156deg,
+    rgba(255,246,214,.34) 156deg 157.4deg, transparent 157.4deg 182deg,
+    rgba(255,246,214,.24) 182deg 183.4deg, transparent 183.4deg 208deg,
+    rgba(255,246,214,.38) 208deg 209.6deg, transparent 209.6deg 234deg,
+    rgba(255,246,214,.26) 234deg 235.4deg, transparent 235.4deg 260deg,
+    rgba(255,246,214,.32) 260deg 261.4deg, transparent 261.4deg 286deg,
+    rgba(255,246,214,.22) 286deg 287.4deg, transparent 287.4deg 312deg,
+    rgba(255,246,214,.36) 312deg 313.6deg, transparent 313.6deg 338deg,
+    rgba(255,246,214,.24) 338deg 339.4deg, transparent 339.4deg 360deg);
+  -webkit-mask-image:radial-gradient(circle, transparent 26%, #000 44%, #000 62%, transparent 82%);
+  mask-image:radial-gradient(circle, transparent 26%, #000 44%, #000 62%, transparent 82%);
+  opacity:0;
+  pointer-events:none;
+  animation:smapRays 1.5s cubic-bezier(.2,.7,.3,1) both;
+}
+@keyframes smapRays{
+  0%{opacity:0;transform:scale(.55) rotate(-10deg)}
+  22%{opacity:.95}
+  100%{opacity:0;transform:scale(1.35) rotate(8deg)}
+}
+.smap.is-done .smap__stage::after{
+  animation:smapBloom 1.8s cubic-bezier(.2,.7,.3,1) both, smapSettle 3.2s ease-in-out 1.8s infinite alternate;
+}
+@keyframes smapBloom{
+  0%{opacity:0;transform:scale(.6)}
+  28%{opacity:1;transform:scale(1.12)}
+  100%{opacity:.6;transform:scale(1)}
+}
+@keyframes smapSettle{
+  from{opacity:.5;transform:scale(.99)}
+  to{opacity:.78;transform:scale(1.03)}
+}
+.smap.is-done .smap__s svg path{
+  fill:#fffdf2;
+  stroke:#ffffff;
+  filter:drop-shadow(0 0 5px rgba(255,252,235,.98)) drop-shadow(0 0 15px rgba(255,214,130,.85));
+}
+.smap.is-done .smap__lines polygon:not(.smap__shine){
+  stroke:rgba(255,246,214,.95);
+  stroke-width:.75;
+}
+.smap.is-done .smap__lines{filter:drop-shadow(0 0 6px rgba(255,238,190,.55))}
+
+/* ==================================================================
+   تقليب الصور: حركة سبرينج بعمق + شعاع نور خفيف
+   ================================================================== */
+.gal__stage{position:relative}
+.gal__img{
+  transition:opacity .52s cubic-bezier(.22,.88,.28,1), transform 1.15s cubic-bezier(.16,.86,.24,1);
+  will-change:opacity, transform;
+  transform:scale(1.075) translate3d(0,10px,0);
+  opacity:0;
+}
+.gal__img.is-on{transform:scale(1) translate3d(0,0,0);opacity:1}
+.gal__sweep{
+  position:absolute;
+  inset:0;
+  z-index:3;
+  pointer-events:none;
+  opacity:0;
+  background:linear-gradient(105deg,
+    rgba(255,255,255,0) 34%,
+    rgba(255,250,235,.30) 48%,
+    rgba(255,255,255,.52) 52%,
+    rgba(255,250,235,.22) 57%,
+    rgba(255,255,255,0) 70%);
+  transform:translate3d(-70%,0,0);
+  border-radius:14px;
+}
+.gal__sweep.is-run{animation:galSweep .9s cubic-bezier(.3,.7,.3,1) both}
+@keyframes galSweep{
+  0%{opacity:0;transform:translate3d(-70%,0,0)}
+  18%{opacity:1}
+  100%{opacity:0;transform:translate3d(70%,0,0)}
+}
+
+/* ==================================================================
+   القلوب: لمعان يعدّي على الجوهرة
+   ================================================================== */
+.pick__sweep{
+  animation:gemSweep 9s cubic-bezier(.42,0,.58,1) infinite;
+  transform-box:fill-box;
+}
+@keyframes gemSweep{
+  0%,64%{transform:translateX(0)}
+  100%{transform:translateX(170px)}
+}
+
+/* ==========================================================
+   ٤) قسم الرسالة — إطار ذهبي مزخرف + قلوب زخرفية + النص
+   ========================================================== */
+.msg--letter{padding-bottom:30px}
+.msg--letter .sec__title{margin-bottom:0}
+
+.letter{position:relative;margin:16px 2px 6px;padding:12px 4px 14px;isolation:isolate}
+
+/* هالة دافية ورا الإطار */
+.letter__aura{
+  position:absolute;inset:-16px -10px;border-radius:44px;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(58% 52% at 50% 40%, rgba(232,200,132,.20), rgba(232,200,132,.05) 46%, transparent 72%),
+    radial-gradient(70% 40% at 50% 100%, rgba(49,214,194,.12), transparent 70%);
+}
+
+/* الإطار: شريط ذهبي مشطوف + بانل داخلي + خطين */
+.letter__frame{
+  position:relative;z-index:1;padding:17px 13px;border-radius:26px;
+  background:linear-gradient(145deg,#fff9e6 0%,#efd79a 11%,#b8934c 29%,#f7e7c0 46%,#c9a557 62%,#8f6f34 80%,#f3e0b4 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.9),
+    inset 0 -2px 4px rgba(80,52,8,.55),
+    0 0 0 3px rgba(4,14,20,.92),
+    0 0 0 4px rgba(232,200,132,.42),
+    0 26px 54px -28px #000,
+    0 0 62px -20px rgba(232,200,132,.40);
+}
+.letter__frame::before{
+  content:'';position:absolute;inset:6px;border-radius:20px;z-index:0;
+  background:
+    radial-gradient(120% 88% at 50% -8%, rgba(49,214,194,.20), transparent 58%),
+    radial-gradient(110% 78% at 50% 112%, rgba(232,200,132,.16), transparent 62%),
+    linear-gradient(160deg,#07232b,#03101a 58%,#020a11);
+  box-shadow:
+    inset 0 0 0 1px rgba(232,200,132,.55),
+    inset 0 0 0 2px rgba(255,255,255,.05),
+    inset 0 2px 0 rgba(255,255,255,.10),
+    inset 0 -14px 26px -18px #000;
+}
+.letter__frame::after{
+  content:'';position:absolute;inset:12px;border-radius:15px;z-index:0;pointer-events:none;
+  border:1px solid rgba(232,200,132,.30);
+  box-shadow:inset 0 0 24px -8px rgba(232,200,132,.38);
+}
+
+/* لمعة ضوء بتعدّي على الإطار كل شوية (transform بس) */
+.letter__sheen{position:absolute;inset:6px;border-radius:20px;overflow:hidden;z-index:1;pointer-events:none}
+.letter__sheen::before{
+  content:'';position:absolute;top:-45%;bottom:-45%;left:0;width:10%;
+  background:linear-gradient(100deg,transparent,rgba(255,247,220,.05) 40%,rgba(255,255,255,.22) 50%,rgba(255,247,220,.04) 60%,transparent);
+  transform:translateX(-60%) skewX(-14deg);
+  animation:letterSheen 9s cubic-bezier(.45,0,.35,1) infinite;
+}
+@keyframes letterSheen{
+  0%{transform:translateX(-60%) skewX(-14deg)}
+  52%,100%{transform:translateX(430%) skewX(-14deg)}
+}
+
+.letter__text{
+  position:relative;z-index:3;margin:0;padding:24px 16px;
+  font-family:var(--font);font-weight:800;
+  font-size:clamp(15px,4.15vw,17px);
+  line-height:2.1;
+  text-align:center;
+  color:#f9f2e0;
+  letter-spacing:.1px;
+  text-shadow:0 1px 0 rgba(0,0,0,.5), 0 0 22px rgba(232,200,132,.16);
+  overflow-wrap:break-word;
+}
+
+/* زخارف الأركان */
+.orn{position:absolute;width:46px;height:46px;z-index:4;pointer-events:none;
+  filter:drop-shadow(0 0 7px rgba(232,200,132,.45))}
+.orn--tl{top:0;left:-2px}
+.orn--tr{top:0;right:-2px;transform:scaleX(-1)}
+.orn--bl{bottom:0;left:-2px;transform:scaleY(-1)}
+.orn--br{bottom:0;right:-2px;transform:scale(-1,-1)}
+
+/* قلوب الزخرفة حوالين الإطار */
+.oh{position:absolute;z-index:5;pointer-events:none;display:block}
+.oh--a{width:36px;height:36px;left:50%;top:-6px;transform:translateX(-50%) rotate(-5deg);
+  filter:drop-shadow(0 7px 12px rgba(0,0,0,.65)) drop-shadow(0 0 15px rgba(232,200,132,.6))}
+.oh--b{width:23px;height:23px;left:-6px;top:24%;transform:rotate(-15deg);
+  filter:drop-shadow(0 0 10px rgba(232,200,132,.55))}
+.oh--c{width:20px;height:20px;right:-6px;top:57%;transform:rotate(13deg)}
+.oh--d{width:17px;height:17px;left:50%;bottom:-4px;transform:translateX(-50%) rotate(7deg)}
+.oh--e{width:13px;height:13px;left:20px;bottom:20px;transform:rotate(-11deg);opacity:.85}
+.oh--f{width:13px;height:13px;right:20px;top:20px;transform:rotate(11deg);opacity:.85}
+
+.oh--fill use{fill:url(#ohG);stroke:#fdf3d4;stroke-width:3.2;stroke-linejoin:round}
+.oh--line use{fill:none;stroke:#e8c884;stroke-width:3;stroke-linejoin:round;opacity:.8}
+
+/* نبضة خفيفة على القلوب المضيئة */
+.oh--glow{animation:ohBreath 5.5s ease-in-out infinite}
+@keyframes ohBreath{0%,100%{opacity:.92}50%{opacity:1}}
+
+/* لحظة كشف الرسالة: لمعة سريعة + القلوب بتنبض مرة */
+.letter.is-flash .letter__sheen::before{animation:letterFlash 1.15s cubic-bezier(.4,0,.3,1)}
+@keyframes letterFlash{0%{transform:translateX(-60%) skewX(-14deg)}100%{transform:translateX(430%) skewX(-14deg)}}
+.letter.is-flash .oh--fill{animation:ohPop .95s cubic-bezier(.2,.9,.3,1)}
+@keyframes ohPop{0%{transform:translateX(-50%) rotate(-5deg) scale(1)}35%{transform:translateX(-50%) rotate(-5deg) scale(1.22)}100%{transform:translateX(-50%) rotate(-5deg) scale(1)}}
+.letter.is-flash .oh--b{animation:ohPopB .95s cubic-bezier(.2,.9,.3,1)}
+@keyframes ohPopB{0%{transform:rotate(-15deg) scale(1)}35%{transform:rotate(-15deg) scale(1.2)}100%{transform:rotate(-15deg) scale(1)}}
+
+.msg.is-shown .letter__frame{animation:letterIn .95s cubic-bezier(.2,.85,.25,1) both}
+@keyframes letterIn{0%{opacity:0;transform:translateY(14px) scale(.965)}100%{opacity:1;transform:none}}
+
+
+/* ==========================================================
+   تثبيت العرض: مفيش سكرول أفقي على الموبايل
+   ========================================================== */
+html{overflow-x:hidden}
+.smap{overflow:hidden;overflow:clip}
+/* نجمة واحدة (قسم الرسالة): مساحة أصغر ونجمة أوضح */
+.smap--one .smap__stage{width:min(100%,104px)}
+.smap--one .smap__s svg{width:23px;height:23px}
+.smap--one .smap__s.is-on svg{width:27px;height:27px}
+
+
+/* ==========================================================
+   تنضيف آخر خيوط البنفسجي + زرار الدخول على مقاس اللوحة
+   ========================================================== */
+.bg__bloom{opacity:.07}
+.bg__bokeh{opacity:.26}
+/* الكورات البنفسجي في الخلفية بقى نور فيروزي-دهبي */
+.bg__bokeh i{background:radial-gradient(circle at 36% 32%, rgba(255,255,255,.85), rgba(160,236,226,.42) 32%, rgba(64,150,158,.14) 64%, transparent 76%)}
+.bg{background:
+  radial-gradient(85% 55% at 12% 2%, rgba(49,214,194,.20) 0%, transparent 62%),
+  radial-gradient(70% 50% at 92% 10%, rgba(40,104,150,.24) 0%, transparent 60%),
+  radial-gradient(95% 62% at 70% 98%, rgba(232,200,132,.16) 0%, transparent 64%),
+  radial-gradient(120% 80% at 50% 40%, #0a2831 0%, #051520 48%, #01060b 100%)}
+.bg__aurora{background:
+  radial-gradient(44% 36% at 22% 26%, rgba(49,214,194,.32) 0%, rgba(49,214,194,.10) 40%, transparent 74%),
+  radial-gradient(40% 32% at 84% 20%, rgba(40,104,150,.30) 0%, rgba(40,104,150,.09) 42%, transparent 76%),
+  radial-gradient(46% 36% at 58% 82%, rgba(232,200,132,.18) 0%, rgba(232,200,132,.06) 42%, transparent 76%)}
+.btn{
+  background:linear-gradient(105deg,#f7e7c0 0%,#e8c884 46%,#c9a557 100%);
+  color:#08222a;
+  text-shadow:none;
+  box-shadow:
+    0 18px 40px -16px rgba(232,200,132,.75),
+    0 8px 22px -12px rgba(49,214,194,.45),
+    inset 0 1px 0 rgba(255,255,255,.75),
+    inset 0 -2px 0 rgba(0,0,0,.20);
+}
+.btn:active{box-shadow:0 10px 22px -14px rgba(232,200,132,.7), inset 0 1px 0 rgba(255,255,255,.5)}
+
+/* ==========================================================
+   آخر الموقع: قلب ثلاثي الأبعاد بيلف + زرار دهبي
+   ========================================================== */
+.closing{
+  position:relative;
+  width:100%;
+  max-width:346px;
+  margin:18px auto 22px;
+  padding-top:138px;
+}
+
+/* القلب: ٣٦ فريم 3D متصوّرين، بيتعرضوا على canvas */
+.closing__art{
+  position:absolute;left:50%;top:0;
+  width:176px;height:176px;margin-left:-88px;
+  z-index:3;pointer-events:none;
+}
+.spin__cv{display:block;width:100%;height:100%}
+
+/* الزرار الدهبي */
+.closing__btn{
+  position:relative;display:block;width:100%;
+  padding:26px 18px 22px;
+  border:0;border-radius:23px;cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+  background:linear-gradient(158deg,#fff9e6 0%,#efd79a 17%,#c9a557 44%,#f3e0b4 64%,#b8934c 85%,#e8c884 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.9),
+    inset 0 -3px 5px rgba(80,52,8,.5),
+    0 0 0 3px rgba(4,14,20,.92),
+    0 0 0 4px rgba(232,200,132,.42),
+    0 26px 52px -26px #000,
+    0 0 64px -22px rgba(232,200,132,.5);
+  transition:transform .16s ease, box-shadow .2s ease, filter .2s ease;
+}
+.closing__btn:active{
+  transform:translateY(2px) scale(.994);
+  filter:brightness(1.05);
+  box-shadow:
+    inset 0 2px 7px rgba(80,52,8,.55),
+    inset 0 -1px 0 rgba(255,255,255,.5),
+    0 0 0 3px rgba(4,14,20,.92),
+    0 0 0 4px rgba(232,200,132,.42),
+    0 10px 24px -18px #000;
+}
+.closing__rim{
+  position:absolute;inset:6px;border-radius:17px;pointer-events:none;
+  border:1px solid rgba(255,255,255,.6);
+  box-shadow:inset 0 0 24px rgba(255,247,220,.42), inset 0 1px 0 rgba(255,255,255,.7);
+}
+.closing__ring{
+  position:absolute;inset:-5px;border-radius:28px;pointer-events:none;
+  border:2px solid rgba(247,231,192,.85);opacity:0;
+}
+.closing__btn.is-tap .closing__ring{animation:ringOut .95s ease-out}
+@keyframes ringOut{0%{opacity:.85;transform:scale(.965)}100%{opacity:0;transform:scale(1.075)}}
+
+.closing__ln{display:block;white-space:nowrap}
+.closing__txt{
+  position:relative;z-index:2;display:block;
+  font-family:var(--font);font-weight:800;
+  font-size:clamp(18px,5.5vw,24px);
+  line-height:1.7;
+  color:#0a1a1f;text-align:center;letter-spacing:.1px;
+  text-shadow:0 1px 0 rgba(255,255,255,.35);
+}
+
+/* قلوب صغيرة بتطلع من الزرار لما يتلمس */
+.puff{
+  position:absolute;left:50%;top:42%;
+  width:14px;height:14px;margin:-7px 0 0 -7px;
+  pointer-events:none;color:#fff6da;
+  animation:puffUp 1.15s cubic-bezier(.2,.7,.3,1) forwards;
+}
+.puff svg{display:block;width:100%;height:100%;fill:currentColor}
+@keyframes puffUp{
+  0%{opacity:0;transform:translate(0,0) scale(.35)}
+  22%{opacity:1}
+  100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(var(--sc))}
+}
+
+@media (prefers-reduced-motion: reduce){
+  .closing__ring{display:none}
+}
