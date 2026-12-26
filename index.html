@@ -608,6 +608,20 @@ html{overflow-x:hidden}
     inset 0 -2px 0 rgba(0,0,0,.20);
 }
 .btn:active{box-shadow:0 10px 22px -14px rgba(232,200,132,.7), inset 0 1px 0 rgba(255,255,255,.5)}
+/* ==========================================================
+   توفير فريمات على الموبايل: كل حركة الخلفية تقف
+   (١) وهو جوه أي قسم  (٢) والصفحة مش ظاهرة
+   ========================================================== */
+body.in-sec .bg *,
+body.in-sec .bg,
+body.page-hidden .bg *,
+body.page-hidden .bg,
+body.page-hidden .closing *,
+body.page-hidden .loader *{
+  animation-play-state:paused !important;
+}
+body.in-sec .bg__canvas,
+body.page-hidden .bg__canvas{display:none !important}
 .btn{display:inline-flex;align-items:center;justify-content:center;font-family:inherit}
 body:not(.css-ready) .note,body:not(.css-ready) .loader,body:not(.css-ready) .site,body:not(.css-ready) .bg{display:none !important}
 @keyframes gateIn{

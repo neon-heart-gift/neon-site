@@ -134,8 +134,15 @@
   }
 
   // الكانفس مابيرسمش غير لحظة ما بتدوس على القلب الكبير، وبعدها بيقف لوحده
-  function tickBg() {
+  var lastBgDraw = 0;
+  function tickBg(now) {
     rafBg = 0;
+    now = now || 0;
+    if (now - lastBgDraw < 31) {              // ٣٠ فريم/ث بالكتير
+      if (bursts.length && !document.hidden) rafBg = requestAnimationFrame(tickBg);
+      return;
+    }
+    lastBgDraw = now;
     drawBg();
     if (bursts.length && !document.hidden) {
       rafBg = requestAnimationFrame(tickBg);
@@ -795,7 +802,8 @@
       var cimg = frame.querySelector('.rec__cover img');
       var cblur = frame.querySelector('.rec__coverblur');
       if (cimg) cimg.src = cov;
-      if (cblur) cblur.style.backgroundImage = cov ? 'url("' + cov + '")' : 'none';
+      var bcv = it.coverBlur || '';
+      if (cblur) cblur.style.backgroundImage = bcv ? 'url("' + bcv + '")' : 'none';
       mapLight(2, k);
       if (list) {
         var bs = list.children;
@@ -1324,6 +1332,7 @@
   function hideHearts() {
     if (pickEl) pickEl.classList.remove('is-on');
     if (siteEl) siteEl.classList.remove('is-pick');
+    document.body.classList.remove('in-sec');
   }
 
   // زرار «كلوس» بيقف تحت الرسالة المفتوحة
@@ -1361,6 +1370,7 @@
     c.classList.add('is-shown');
     hideHearts();
     if (siteEl) siteEl.classList.add('is-card');
+    document.body.classList.add('in-sec');   // نوقف حركة الخلفية، الفريمات للصور
     if (hi >= 0 && hearts[hi]) {
       opened[ci] = true;
       refreshPick();
@@ -1948,6 +1958,7 @@
       window.__rz = setTimeout(function () { resize(); placeNext(); }, 180);
     });
     document.addEventListener('visibilitychange', function () {
+      document.body.classList.toggle('page-hidden', document.hidden);
       if (document.hidden) {
         document.body.classList.add('is-paused');
         if (rafBg) { cancelAnimationFrame(rafBg); rafBg = 0; running = false; }

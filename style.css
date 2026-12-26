@@ -2801,7 +2801,7 @@ body.bg-quiet .bg__aurora{animation-play-state:paused!important}
   inset:-24px;
   background-size:cover;
   background-position:center;
-  filter:blur(20px) saturate(1.3) brightness(.85);
+  filter:saturate(1.15) brightness(.85);   /* البلور نفسه متصوّر في الملف */
   opacity:.9;
 }
 .rec__cover img{
@@ -3376,3 +3376,18 @@ html{overflow-x:hidden}
 @media (prefers-reduced-motion: reduce){
   .closing__ring{display:none}
 }
+
+/* ==========================================================
+   توفير فريمات على الموبايل: كل حركة الخلفية تقف
+   (١) وهو جوه أي قسم  (٢) والصفحة مش ظاهرة
+   ========================================================== */
+body.in-sec .bg *,
+body.in-sec .bg,
+body.page-hidden .bg *,
+body.page-hidden .bg,
+body.page-hidden .closing *,
+body.page-hidden .loader *{
+  animation-play-state:paused !important;
+}
+body.in-sec .bg__canvas,
+body.page-hidden .bg__canvas{display:none !important}
